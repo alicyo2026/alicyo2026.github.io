@@ -13,4 +13,6 @@ Prototype public GitHub Pages, sans paiement réel. Le dépôt ne doit pas recev
 ## Tests avant publication
 Vérifier sur Safari iPhone et ordinateur : affichage, filtres, agrandissement, avis persistants et export, choix de tailles, panier de démonstration, images et liens. Ne pas fusionner si les tests échouent. La branche de sauvegarde `backup-before-refactor-2026-12-11` conserve l’état initial.
 
-La collection RECOVERY et ses fichiers définitifs ne sont pas présents dans le catalogue historique : à intégrer après récupération des originaux validés.
+Les [résultats de la pull request nº 1](docs/verification-pr-1.md) documentent la campagne Chromium et WebKit ainsi que les commandes de vérification.
+
+La collection [RECOVERY](master/12-recovery/) dispose de son emplacement. Les fiches seront intégrées après récupération des éléments validés.
