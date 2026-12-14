@@ -3,111 +3,111 @@ const items = [
     "cat": "Lifestyle",
     "name": "Hoodie URBAN 001",
     "price": 59.99,
-    "img": "assets/images/hero-lifestyle.jpg",
-    "desc": "Anthracite délavé · ED argent poitrine · ED discret, dos vierge (visuel à actualiser)",
+    "img": "assets/images/gallery/ED-H-001.webp",
+    "desc": "Anthracite délavé · ED argent poitrine · ED discret, dos vierge",
     "collection": "URBAN",
-    "status": "Galerie individuelle à importer",
+    "status": "Maquette · prototype à valider",
     "ref": "ED-H-001",
-    "gallery": "assets/images/gallery/ED-H-001.jpg"
+    "gallery": "assets/images/gallery/ED-H-001.webp"
   },
   {
     "cat": "Lifestyle",
     "name": "Hoodie ORIGINAL 001",
     "price": 59.99,
-    "img": "assets/images/hero-lifestyle.jpg",
-    "desc": "Hoodie oversize · emblème ORIGINAL · finition et emplacement à vérifier sur la planche MASTER.",
+    "img": "assets/images/gallery/ED-H-002.webp",
+    "desc": "Coupe oversize et grand emblème ORIGINAL au dos. Marquage à confirmer sur échantillon.",
     "collection": "ORIGINAL",
-    "status": "Galerie individuelle à importer",
+    "status": "Maquette · prototype à valider",
     "ref": "ED-H-002",
-    "gallery": "assets/images/gallery/ED-H-002.jpg"
+    "gallery": "assets/images/gallery/ED-H-002.webp"
   },
   {
     "cat": "Lifestyle",
     "name": "Hoodie ARTISTIC 001",
     "price": 59.99,
-    "img": "assets/images/hoodie-artistic.jpg",
+    "img": "assets/images/gallery/ED-H-003.webp",
     "desc": "Écru · illustration District Kid",
     "collection": "ARTISTIC",
-    "status": "Galerie individuelle à importer",
+    "status": "Maquette · prototype à valider",
     "ref": "ED-H-003",
-    "gallery": "assets/images/gallery/ED-H-003.jpg"
+    "gallery": "assets/images/gallery/ED-H-003.webp"
   },
   {
     "cat": "Lifestyle",
     "name": "T-shirt URBAN 001",
     "price": 29.99,
-    "img": "assets/images/tshirts-urban-original.jpg",
-    "desc": "Anthracite · ED argent · ED discret, dos vierge (visuel à actualiser)",
+    "img": "assets/images/gallery/ED-T-001.webp",
+    "desc": "Anthracite · ED argent · ED discret, dos vierge",
     "collection": "URBAN",
-    "status": "Galerie individuelle à importer",
+    "status": "Maquette · prototype à valider",
     "ref": "ED-T-001",
-    "gallery": "assets/images/gallery/ED-T-001.jpg"
+    "gallery": "assets/images/gallery/ED-T-001.webp"
   },
   {
     "cat": "Lifestyle",
     "name": "T-shirt ORIGINAL 001",
     "price": 34.99,
-    "img": "assets/images/tshirts-urban-original.jpg",
+    "img": "assets/images/gallery/ED-T-002.webp",
     "desc": "Noir · emblème au dos",
     "collection": "ORIGINAL",
-    "status": "Galerie individuelle à importer",
+    "status": "Maquette · prototype à valider",
     "ref": "ED-T-002",
-    "gallery": "assets/images/gallery/ED-T-002.jpg"
+    "gallery": "assets/images/gallery/ED-T-002.webp"
   },
   {
     "cat": "Lifestyle",
     "name": "T-shirt ARTISTIC 001",
     "price": 34.99,
-    "img": "assets/images/tshirt-artistic.jpg",
+    "img": "assets/images/gallery/ED-T-003.webp",
     "desc": "Écru · District Kid",
     "collection": "ARTISTIC",
-    "status": "Galerie individuelle à importer",
+    "status": "Maquette · prototype à valider",
     "ref": "ED-T-003",
-    "gallery": "assets/images/gallery/ED-T-003.jpg"
+    "gallery": "assets/images/gallery/ED-T-003.webp"
   },
   {
     "cat": "Lifestyle",
     "name": "Jogging URBAN classique",
     "price": 44.99,
-    "img": "assets/images/joggings.jpg",
-    "desc": "Anthracite · coupe classique · ED discret, dos vierge (visuel à actualiser)",
+    "img": "assets/images/gallery/ED-J-001.webp",
+    "desc": "Anthracite · coupe classique · ED discret, dos vierge",
     "collection": "URBAN",
-    "status": "Galerie individuelle à importer",
+    "status": "Maquette · prototype à valider",
     "ref": "ED-J-001",
-    "gallery": "assets/images/gallery/ED-J-001.jpg"
+    "gallery": "assets/images/gallery/ED-J-001.webp"
   },
   {
     "cat": "Lifestyle",
     "name": "Jogging ORIGINAL classique",
     "price": 44.99,
-    "img": "assets/images/joggings.jpg",
+    "img": "assets/images/gallery/ED-J-002.webp",
     "desc": "Noir · coupe classique",
     "collection": "ORIGINAL",
-    "status": "Galerie individuelle à importer",
+    "status": "Maquette · prototype à valider",
     "ref": "ED-J-002",
-    "gallery": "assets/images/gallery/ED-J-002.jpg"
+    "gallery": "assets/images/gallery/ED-J-002.webp"
   },
   {
     "cat": "Lifestyle",
     "name": "Jogging URBAN baggy",
     "price": 49.99,
-    "img": "assets/images/joggings.jpg",
-    "desc": "Anthracite · coupe ample · ED discret, dos vierge (visuel à actualiser)",
+    "img": "assets/images/gallery/ED-J-003.webp",
+    "desc": "Anthracite · coupe ample · ED discret, dos vierge",
     "collection": "URBAN",
-    "status": "Galerie individuelle à importer",
+    "status": "Maquette · prototype à valider",
     "ref": "ED-J-003",
-    "gallery": "assets/images/gallery/ED-J-003.jpg"
+    "gallery": "assets/images/gallery/ED-J-003.webp"
   },
   {
     "cat": "Lifestyle",
     "name": "Jogging ORIGINAL baggy",
     "price": 49.99,
-    "img": "assets/images/joggings.jpg",
+    "img": "assets/images/gallery/ED-J-004.webp",
     "desc": "Noir · coupe ample",
     "collection": "ORIGINAL",
-    "status": "Galerie individuelle à importer",
+    "status": "Maquette · prototype à valider",
     "ref": "ED-J-004",
-    "gallery": "assets/images/gallery/ED-J-004.jpg"
+    "gallery": "assets/images/gallery/ED-J-004.webp"
   },
   {
     "cat": "Lifestyle",
@@ -116,161 +116,161 @@ const items = [
     "img": "",
     "desc": "500–550 GSM envisagés · molleton gratté",
     "collection": "Lifestyle",
-    "status": "Concept à développer"
+    "status": "Concept"
   },
   {
     "cat": "Outerwear",
     "name": "Doudoune WINTER URBAN",
     "price": 79.99,
-    "img": "assets/images/outerwear.jpg",
-    "desc": "Maquette de collection · chaleur et textile à confirmer · ED discret, dos vierge (visuel à actualiser)",
+    "img": "assets/images/gallery/ED-W-001.webp",
+    "desc": "Maquette de collection · chaleur et textile à confirmer · ED discret, dos vierge",
     "collection": "Outerwear",
-    "status": "Galerie individuelle à importer",
+    "status": "Maquette · prototype à valider",
     "ref": "ED-W-001",
-    "gallery": "assets/images/gallery/ED-W-001.jpg"
+    "gallery": "assets/images/gallery/ED-W-001.webp"
   },
   {
     "cat": "Outerwear",
     "name": "Doudoune WINTER ORIGINAL",
     "price": 79.99,
-    "img": "assets/images/outerwear.jpg",
+    "img": "assets/images/gallery/ED-W-002.webp",
     "desc": "Maquette de collection · chaleur et textile à confirmer",
     "collection": "Outerwear",
-    "status": "Galerie individuelle à importer",
+    "status": "Maquette · prototype à valider",
     "ref": "ED-W-002",
-    "gallery": "assets/images/gallery/ED-W-002.jpg"
+    "gallery": "assets/images/gallery/ED-W-002.webp"
   },
   {
     "cat": "Outerwear",
     "name": "Veste TRANSITION URBAN",
     "price": 69.99,
-    "img": "assets/images/outerwear.jpg",
-    "desc": "Maquette de collection · chaleur et textile à confirmer · ED discret, dos vierge (visuel à actualiser)",
+    "img": "assets/images/gallery/ED-W-003.webp",
+    "desc": "Maquette de collection · chaleur et textile à confirmer · ED discret, dos vierge",
     "collection": "Outerwear",
-    "status": "Galerie individuelle à importer",
+    "status": "Maquette · prototype à valider",
     "ref": "ED-W-003",
-    "gallery": "assets/images/gallery/ED-W-003.jpg"
+    "gallery": "assets/images/gallery/ED-W-003.webp"
   },
   {
     "cat": "Outerwear",
     "name": "Veste TRANSITION ORIGINAL",
     "price": 69.99,
-    "img": "assets/images/outerwear.jpg",
+    "img": "assets/images/gallery/ED-W-004.webp",
     "desc": "Maquette de collection · chaleur et textile à confirmer",
     "collection": "Outerwear",
-    "status": "Galerie individuelle à importer",
+    "status": "Maquette · prototype à valider",
     "ref": "ED-W-004",
-    "gallery": "assets/images/gallery/ED-W-004.jpg"
+    "gallery": "assets/images/gallery/ED-W-004.webp"
   },
   {
     "cat": "Outerwear",
     "name": "Softshell URBAN",
     "price": 59.99,
-    "img": "assets/images/outerwear.jpg",
-    "desc": "Maquette de collection · chaleur et textile à confirmer · ED discret, dos vierge (visuel à actualiser)",
+    "img": "assets/images/gallery/ED-W-005.webp",
+    "desc": "Maquette de collection · chaleur et textile à confirmer · ED discret, dos vierge",
     "collection": "Outerwear",
-    "status": "Galerie individuelle à importer",
+    "status": "Maquette · prototype à valider",
     "ref": "ED-W-005",
-    "gallery": "assets/images/gallery/ED-W-005.jpg"
+    "gallery": "assets/images/gallery/ED-W-005.webp"
   },
   {
     "cat": "Outerwear",
     "name": "Softshell ORIGINAL",
     "price": 59.99,
-    "img": "assets/images/outerwear.jpg",
+    "img": "assets/images/gallery/ED-W-006.webp",
     "desc": "Maquette de collection · chaleur et textile à confirmer",
     "collection": "Outerwear",
-    "status": "Galerie individuelle à importer",
+    "status": "Maquette · prototype à valider",
     "ref": "ED-W-006",
-    "gallery": "assets/images/gallery/ED-W-006.jpg"
+    "gallery": "assets/images/gallery/ED-W-006.webp"
   },
   {
     "cat": "Essentials",
     "name": "Bonnet classique à revers",
     "price": 14.99,
-    "img": "assets/images/essentials.jpg",
-    "desc": "Cahier des charges individuel retrouvé · prototype et finitions à confirmer.",
+    "img": "assets/images/gallery/ESS-B-001.webp",
+    "desc": "Maille côtelée à revers. Quatre combinaisons de coloris.",
     "collection": "Essentials",
-    "status": "Galerie individuelle à importer",
+    "status": "Maquette · prototype à valider",
     "ref": "ESS-B-001",
-    "gallery": "assets/images/gallery/ESS-B-001.jpg"
+    "gallery": "assets/images/gallery/ESS-B-001.webp"
   },
   {
     "cat": "Essentials",
     "name": "Casquette classique structurée",
     "price": 19.99,
-    "img": "assets/images/essentials.jpg",
-    "desc": "Cahier des charges individuel retrouvé · prototype et finitions à confirmer.",
+    "img": "assets/images/gallery/ESS-C-001.webp",
+    "desc": "Casquette classique structurée, visière incurvée.",
     "collection": "Essentials",
-    "status": "Galerie individuelle à importer",
+    "status": "Maquette · prototype à valider",
     "ref": "ESS-C-001",
-    "gallery": "assets/images/gallery/ESS-C-001.jpg"
+    "gallery": "assets/images/gallery/ESS-C-001.webp"
   },
   {
     "cat": "Essentials",
     "name": "Chaussettes mi-mollet",
     "price": 9.99,
-    "img": "assets/images/essentials.jpg",
-    "desc": "Cahier des charges individuel retrouvé · prototype et finitions à confirmer.",
+    "img": "assets/images/gallery/ESS-S-001.webp",
+    "desc": "Chaussettes mi-mollet : dont blanc avec ED noir et taupe avec ED champagne.",
     "collection": "Essentials",
-    "status": "Galerie individuelle à importer",
+    "status": "Maquette · prototype à valider",
     "ref": "ESS-S-001",
-    "gallery": "assets/images/gallery/ESS-S-001.jpg"
+    "gallery": "assets/images/gallery/ESS-S-001.webp"
   },
   {
     "cat": "Essentials",
     "name": "Gourde en inox",
     "price": 12.99,
-    "img": "assets/images/essentials.jpg",
-    "desc": "Cahier des charges individuel retrouvé · prototype et finitions à confirmer.",
+    "img": "assets/images/gallery/ESS-G-001.webp",
+    "desc": "Gourde en inox à finition mate, bouchon à vis avec anse.",
     "collection": "Essentials",
-    "status": "Galerie individuelle à importer",
+    "status": "Maquette · prototype à valider",
     "ref": "ESS-G-001",
-    "gallery": "assets/images/gallery/ESS-G-001.jpg"
+    "gallery": "assets/images/gallery/ESS-G-001.webp"
   },
   {
     "cat": "Essentials",
     "name": "Porte-clés en sangle tissée",
     "price": 5.99,
-    "img": "assets/images/essentials.jpg",
-    "desc": "Cahier des charges individuel retrouvé · prototype et finitions à confirmer.",
+    "img": "assets/images/gallery/ESS-K-001.webp",
+    "desc": "Sangle tissée, monogramme et signature sur faces opposées.",
     "collection": "Essentials",
-    "status": "Galerie individuelle à importer",
+    "status": "Maquette · prototype à valider",
     "ref": "ESS-K-001",
-    "gallery": "assets/images/gallery/ESS-K-001.jpg"
+    "gallery": "assets/images/gallery/ESS-K-001.webp"
   },
   {
     "cat": "Essentials",
     "name": "Bracelet ED Signature",
     "price": 7.99,
-    "img": "assets/images/essentials.jpg",
-    "desc": "Cahier des charges individuel retrouvé · prototype et finitions à confirmer.",
+    "img": "assets/images/gallery/ESS-BR-001.webp",
+    "desc": "Bracelets SIGNATURE, avec monogramme ED.",
     "collection": "Essentials",
-    "status": "Galerie individuelle à importer",
+    "status": "Maquette · prototype à valider",
     "ref": "ESS-BR-001",
-    "gallery": "assets/images/gallery/ESS-BR-001.jpg"
+    "gallery": "assets/images/gallery/ESS-BR-001.webp"
   },
   {
     "cat": "Essentials",
     "name": "Tour de cou SIGNATURE",
     "price": 9.99,
-    "img": "assets/images/essentials.jpg",
-    "desc": "Cahier des charges individuel retrouvé · prototype et finitions à confirmer.",
+    "img": "assets/images/gallery/ESS-TC-001.webp",
+    "desc": "Tour de cou lifestyle aux marquages discrets.",
     "collection": "Essentials",
-    "status": "Galerie individuelle à importer",
+    "status": "Maquette · prototype à valider",
     "ref": "ESS-TC-001",
-    "gallery": "assets/images/gallery/ESS-TC-001.jpg"
+    "gallery": "assets/images/gallery/ESS-TC-001.webp"
   },
   {
     "cat": "Essentials",
     "name": "Stickers — Trio MASTER",
     "price": 3.99,
-    "img": "assets/images/essentials.jpg",
-    "desc": "Cahier des charges individuel retrouvé · prototype et finitions à confirmer.",
+    "img": "assets/images/gallery/ESS-ST-001.webp",
+    "desc": "Monogramme ED, emblème ORIGINAL et signature.",
     "collection": "Essentials",
-    "status": "Galerie individuelle à importer",
+    "status": "Maquette · prototype à valider",
     "ref": "ESS-ST-001",
-    "gallery": "assets/images/gallery/ESS-ST-001.jpg"
+    "gallery": "assets/images/gallery/ESS-ST-001.webp"
   },
   {
     "cat": "Performance",
@@ -279,7 +279,7 @@ const items = [
     "img": "",
     "desc": "Enfants, adolescents, adultes · création à venir",
     "collection": "Performance",
-    "status": "Concept à développer"
+    "status": "Concept"
   },
   {
     "cat": "Performance",
@@ -288,7 +288,7 @@ const items = [
     "img": "",
     "desc": "Enfants, adolescents, adultes · création à venir",
     "collection": "Performance",
-    "status": "Concept à développer"
+    "status": "Concept"
   },
   {
     "cat": "Performance",
@@ -297,7 +297,7 @@ const items = [
     "img": "",
     "desc": "Enfants, adolescents, adultes · création à venir",
     "collection": "Performance",
-    "status": "Concept à développer"
+    "status": "Concept"
   },
   {
     "cat": "Performance",
@@ -306,7 +306,7 @@ const items = [
     "img": "",
     "desc": "Enfants, adolescents, adultes · création à venir",
     "collection": "Performance",
-    "status": "Concept à développer"
+    "status": "Concept"
   },
   {
     "cat": "Performance",
@@ -315,7 +315,7 @@ const items = [
     "img": "",
     "desc": "Enfants, adolescents, adultes · création à venir",
     "collection": "Performance",
-    "status": "Concept à développer"
+    "status": "Concept"
   },
   {
     "cat": "Signature",
@@ -324,7 +324,7 @@ const items = [
     "img": "",
     "desc": "Concept à développer · finition à valider",
     "collection": "Signature",
-    "status": "Concept à développer"
+    "status": "Concept"
   },
   {
     "cat": "Signature",
@@ -333,7 +333,7 @@ const items = [
     "img": "",
     "desc": "Concept à développer · finition à valider",
     "collection": "Signature",
-    "status": "Concept à développer"
+    "status": "Concept"
   },
   {
     "cat": "Signature",
@@ -342,29 +342,29 @@ const items = [
     "img": "",
     "desc": "Concept à développer · finition à valider",
     "collection": "Signature",
-    "status": "Concept à développer"
+    "status": "Concept"
   },
   {
     "cat": "Lifestyle",
     "name": "FULL ZIP URBAN FIT",
     "price": 59.99,
-    "img": "",
+    "img": "assets/images/gallery/ED-Z-001.webp",
     "desc": "Gilet ajusté, capuche, 400–450 GSM cible · ED poitrine, dos vierge",
     "collection": "URBAN",
-    "status": "Galerie individuelle à importer",
+    "status": "Maquette · prototype à valider",
     "ref": "ED-Z-001",
-    "gallery": "assets/images/gallery/ED-Z-001.jpg"
+    "gallery": "assets/images/gallery/ED-Z-001.webp"
   },
   {
     "cat": "Performance",
     "name": "Bidon vélo 500 ml",
     "price": null,
-    "img": "",
-    "desc": "Version V3 · emblème ORIGINAL · prototype à confirmer.",
+    "img": "assets/images/gallery/PER-G-001.webp",
+    "desc": "Version V3 : emblème ORIGINAL et signature Eloan, recto et verso.",
     "collection": "Performance",
-    "status": "Galerie individuelle à importer",
+    "status": "Maquette · prototype à valider",
     "ref": "PER-G-001",
-    "gallery": "assets/images/gallery/PER-G-001.jpg"
+    "gallery": "assets/images/gallery/PER-G-001.webp"
   },
   {
     "cat": "Shop the look",
@@ -377,7 +377,7 @@ const items = [
       "Jogging"
     ],
     "collection": "Shop the look",
-    "status": "Concept à développer"
+    "status": "Concept"
   },
   {
     "cat": "Shop the look",
@@ -391,7 +391,7 @@ const items = [
       "Doudoune"
     ],
     "collection": "Shop the look",
-    "status": "Concept à développer"
+    "status": "Concept"
   },
   {
     "cat": "Shop the look",
@@ -404,7 +404,7 @@ const items = [
       "Jogging"
     ],
     "collection": "Shop the look",
-    "status": "Concept à développer"
+    "status": "Concept"
   },
   {
     "cat": "Shop the look",
@@ -414,7 +414,7 @@ const items = [
     "desc": "Casquette, bonnet, gourde, porte-clés",
     "parts": [],
     "collection": "Shop the look",
-    "status": "Concept à développer"
+    "status": "Concept"
   },
   {
     "ref": "ED-H-004",
@@ -423,9 +423,9 @@ const items = [
     "name": "Hoodie The District Kid — variante",
     "desc": "Illustration au dos · ED Artistic poitrine · noir, anthracite, écru.",
     "price": null,
-    "img": "",
-    "gallery": "assets/images/gallery/ED-H-004.jpg",
-    "status": "Galerie individuelle à importer"
+    "img": "assets/images/gallery/ED-H-004.webp",
+    "gallery": "assets/images/gallery/ED-H-004.webp",
+    "status": "Maquette · prototype à valider"
   },
   {
     "ref": "ED-H-005",
@@ -434,9 +434,9 @@ const items = [
     "name": "Hoodie The District Rider",
     "desc": "Illustration cycliste au dos · ED Artistic poitrine · noir, anthracite, écru.",
     "price": null,
-    "img": "",
-    "gallery": "assets/images/gallery/ED-H-005.jpg",
-    "status": "Galerie individuelle à importer"
+    "img": "assets/images/gallery/ED-H-005.webp",
+    "gallery": "assets/images/gallery/ED-H-005.webp",
+    "status": "Maquette · prototype à valider"
   },
   {
     "ref": "ED-T-004",
@@ -445,9 +445,9 @@ const items = [
     "name": "T-shirt The District Kid Gold",
     "desc": "Oversize · coton premium, 250 GSM cible · noir, anthracite, écru.",
     "price": null,
-    "img": "",
-    "gallery": "assets/images/gallery/ED-T-004.jpg",
-    "status": "Galerie individuelle à importer"
+    "img": "assets/images/gallery/ED-T-004.webp",
+    "gallery": "assets/images/gallery/ED-T-004.webp",
+    "status": "Maquette · prototype à valider"
   },
   {
     "ref": "ED-T-005",
@@ -456,9 +456,9 @@ const items = [
     "name": "T-shirt The District Rider",
     "desc": "Oversize · coton premium, 250 GSM cible · noir, anthracite, écru.",
     "price": null,
-    "img": "",
-    "gallery": "assets/images/gallery/ED-T-005.jpg",
-    "status": "Galerie individuelle à importer"
+    "img": "assets/images/gallery/ED-T-005.webp",
+    "gallery": "assets/images/gallery/ED-T-005.webp",
+    "status": "Maquette · prototype à valider"
   },
   {
     "ref": "ED-J-005",
@@ -467,9 +467,9 @@ const items = [
     "name": "Jogging FIT premium",
     "desc": "Coupe ajustée · assorti au full zip · noir, anthracite, écru.",
     "price": null,
-    "img": "",
-    "gallery": "assets/images/gallery/ED-J-005.jpg",
-    "status": "Galerie individuelle à importer"
+    "img": "assets/images/gallery/ED-J-005.webp",
+    "gallery": "assets/images/gallery/ED-J-005.webp",
+    "status": "Maquette · prototype à valider"
   },
   {
     "ref": "REC-H-001",
@@ -478,9 +478,9 @@ const items = [
     "name": "Hoodie RECOVERY",
     "desc": "Confort après l’effort · noir profond, taupe, écru.",
     "price": null,
-    "img": "",
-    "gallery": "assets/images/gallery/REC-H-001.jpg",
-    "status": "Galerie individuelle à importer"
+    "img": "assets/images/gallery/REC-H-001.webp",
+    "gallery": "assets/images/gallery/REC-H-001.webp",
+    "status": "Maquette · prototype à valider"
   },
   {
     "ref": "REC-Z-001",
@@ -489,9 +489,9 @@ const items = [
     "name": "Full zip RECOVERY",
     "desc": "Gilet zippé · noir profond, taupe, écru.",
     "price": null,
-    "img": "",
-    "gallery": "assets/images/gallery/REC-Z-001.jpg",
-    "status": "Galerie individuelle à importer"
+    "img": "assets/images/gallery/REC-Z-001.webp",
+    "gallery": "assets/images/gallery/REC-Z-001.webp",
+    "status": "Maquette · prototype à valider"
   },
   {
     "ref": "REC-S-001",
@@ -500,9 +500,9 @@ const items = [
     "name": "Sweatshirt RECOVERY",
     "desc": "Col rond épais, coupe oversize · noir profond, taupe, écru.",
     "price": 59.99,
-    "img": "",
-    "gallery": "assets/images/gallery/REC-S-001.jpg",
-    "status": "Galerie individuelle à importer"
+    "img": "assets/images/gallery/REC-S-001.webp",
+    "gallery": "assets/images/gallery/REC-S-001.webp",
+    "status": "Maquette · prototype à valider"
   },
   {
     "ref": "REC-P-001",
@@ -511,9 +511,9 @@ const items = [
     "name": "Jogging RECOVERY classique",
     "desc": "Coupe décontractée, chevilles resserrées, dos vierge · noir, taupe, écru.",
     "price": null,
-    "img": "",
-    "gallery": "assets/images/gallery/REC-P-001.jpg",
-    "status": "Galerie individuelle à importer"
+    "img": "assets/images/gallery/REC-P-001.webp",
+    "gallery": "assets/images/gallery/REC-P-001.webp",
+    "status": "Maquette · prototype à valider"
   },
   {
     "ref": "REC-P-002",
@@ -522,261 +522,261 @@ const items = [
     "name": "Jogging RECOVERY baggy",
     "desc": "Jambes larges, bas ouverts, dos vierge · noir, taupe, écru.",
     "price": null,
-    "img": "",
-    "gallery": "assets/images/gallery/REC-P-002.jpg",
-    "status": "Galerie individuelle à importer"
+    "img": "assets/images/gallery/REC-P-002.webp",
+    "gallery": "assets/images/gallery/REC-P-002.webp",
+    "status": "Maquette · prototype à valider"
   },
   {
     "ref": "ESS-B-002",
     "cat": "Essentials",
     "collection": "Essentials",
     "name": "Bonnet Docker à revers",
-    "desc": "Maquette individuelle et dossier de conception retrouvés · prix et prototype à confirmer.",
+    "desc": "Coupe courte façon Docker, avec revers côtelé.",
     "price": null,
-    "img": "",
-    "gallery": "assets/images/gallery/ESS-B-002.jpg",
-    "status": "Galerie individuelle à importer"
+    "img": "assets/images/gallery/ESS-B-002.webp",
+    "gallery": "assets/images/gallery/ESS-B-002.webp",
+    "status": "Maquette · prototype à valider"
   },
   {
     "ref": "ESS-C-002",
     "cat": "Essentials",
     "collection": "Essentials",
     "name": "Casquette Snapback",
-    "desc": "Maquette individuelle et dossier de conception retrouvés · prix et prototype à confirmer.",
+    "desc": "Snapback V2 : forme arrondie, profil moyen et visière plate.",
     "price": null,
-    "img": "",
-    "gallery": "assets/images/gallery/ESS-C-002.jpg",
-    "status": "Galerie individuelle à importer"
+    "img": "assets/images/gallery/ESS-C-002.webp",
+    "gallery": "assets/images/gallery/ESS-C-002.webp",
+    "status": "Maquette · prototype à valider"
   },
   {
     "ref": "ESS-G-002",
     "cat": "Essentials",
     "collection": "Essentials",
     "name": "Gourde — variante 002",
-    "desc": "Maquette individuelle et dossier de conception retrouvés · prix et prototype à confirmer.",
+    "desc": "Bidon souple pour le vélo, avec logo devant et signature au dos.",
     "price": null,
-    "img": "",
-    "gallery": "assets/images/gallery/ESS-G-002.jpg",
-    "status": "Galerie individuelle à importer"
+    "img": "assets/images/gallery/ESS-G-002.webp",
+    "gallery": "assets/images/gallery/ESS-G-002.webp",
+    "status": "Maquette · prototype à valider"
   },
   {
     "ref": "ESS-K-002",
     "cat": "Essentials",
     "collection": "Essentials",
     "name": "Porte-clés ED en métal",
-    "desc": "Maquette individuelle et dossier de conception retrouvés · prix et prototype à confirmer.",
+    "desc": "Porte-clés découpé en forme du monogramme ED.",
     "price": null,
-    "img": "",
-    "gallery": "assets/images/gallery/ESS-K-002.jpg",
-    "status": "Galerie individuelle à importer"
+    "img": "assets/images/gallery/ESS-K-002.webp",
+    "gallery": "assets/images/gallery/ESS-K-002.webp",
+    "status": "Maquette · prototype à valider"
   },
   {
     "ref": "ESS-K-003",
     "cat": "Essentials",
     "collection": "Essentials",
     "name": "Porte-clés ORIGINAL en silicone",
-    "desc": "Maquette individuelle et dossier de conception retrouvés · prix et prototype à confirmer.",
+    "desc": "Emblème ORIGINAL en relief, avec plusieurs combinaisons de coloris.",
     "price": null,
-    "img": "",
-    "gallery": "assets/images/gallery/ESS-K-003.jpg",
-    "status": "Galerie individuelle à importer"
+    "img": "assets/images/gallery/ESS-K-003.webp",
+    "gallery": "assets/images/gallery/ESS-K-003.webp",
+    "status": "Maquette · prototype à valider"
   },
   {
     "ref": "ESS-ST-002",
     "cat": "Essentials",
     "collection": "Essentials",
     "name": "Stickers ARTISTIC",
-    "desc": "Maquette individuelle et dossier de conception retrouvés · prix et prototype à confirmer.",
+    "desc": "Illustrations ARTISTIC : District Kid et The Rider.",
     "price": null,
-    "img": "",
-    "gallery": "assets/images/gallery/ESS-ST-002.jpg",
-    "status": "Galerie individuelle à importer"
+    "img": "assets/images/gallery/ESS-ST-002.webp",
+    "gallery": "assets/images/gallery/ESS-ST-002.webp",
+    "status": "Maquette · prototype à valider"
   },
   {
     "ref": "ESS-ST-003",
     "cat": "Essentials",
     "collection": "Essentials",
     "name": "Stickers LOGOS",
-    "desc": "Maquette individuelle et dossier de conception retrouvés · prix et prototype à confirmer.",
+    "desc": "Déclinaisons des logos du projet.",
     "price": null,
-    "img": "",
-    "gallery": "assets/images/gallery/ESS-ST-003.jpg",
-    "status": "Galerie individuelle à importer"
+    "img": "assets/images/gallery/ESS-ST-003.webp",
+    "gallery": "assets/images/gallery/ESS-ST-003.webp",
+    "status": "Maquette · prototype à valider"
   },
   {
     "ref": "ESS-BR-002",
     "cat": "Essentials",
     "collection": "Essentials",
     "name": "Bracelet ARTISTIC",
-    "desc": "Maquette individuelle et dossier de conception retrouvés · prix et prototype à confirmer.",
+    "desc": "Bracelets ARTISTIC, avec accents orange et champagne.",
     "price": null,
-    "img": "",
-    "gallery": "assets/images/gallery/ESS-BR-002.jpg",
-    "status": "Galerie individuelle à importer"
+    "img": "assets/images/gallery/ESS-BR-002.webp",
+    "gallery": "assets/images/gallery/ESS-BR-002.webp",
+    "status": "Maquette · prototype à valider"
   },
   {
     "ref": "ESS-TC-002",
     "cat": "Essentials",
     "collection": "Essentials",
     "name": "Tour de cou ARTISTIC",
-    "desc": "Maquette individuelle et dossier de conception retrouvés · prix et prototype à confirmer.",
+    "desc": "Tour de cou sportif avec graphismes ARTISTIC.",
     "price": null,
-    "img": "",
-    "gallery": "assets/images/gallery/ESS-TC-002.jpg",
-    "status": "Galerie individuelle à importer"
+    "img": "assets/images/gallery/ESS-TC-002.webp",
+    "gallery": "assets/images/gallery/ESS-TC-002.webp",
+    "status": "Maquette · prototype à valider"
   },
   {
     "ref": "ESS-SAD-001",
     "cat": "Essentials",
     "collection": "Essentials",
     "name": "Sac à dos URBAN",
-    "desc": "Maquette individuelle et dossier de conception retrouvés · prix et prototype à confirmer.",
+    "desc": "Sac à dos · voir les coloris dans la galerie.",
     "price": null,
-    "img": "",
-    "gallery": "assets/images/gallery/ESS-SAD-001.jpg",
-    "status": "Galerie individuelle à importer"
+    "img": "assets/images/gallery/ESS-SAD-001.webp",
+    "gallery": "assets/images/gallery/ESS-SAD-001.webp",
+    "status": "Maquette · prototype à valider"
   },
   {
     "ref": "ESS-SAD-002",
     "cat": "Essentials",
     "collection": "Essentials",
     "name": "Sac à dos ARTISTIC",
-    "desc": "Maquette individuelle et dossier de conception retrouvés · prix et prototype à confirmer.",
+    "desc": "Sac à dos · voir les coloris dans la galerie.",
     "price": null,
-    "img": "",
-    "gallery": "assets/images/gallery/ESS-SAD-002.jpg",
-    "status": "Galerie individuelle à importer"
+    "img": "assets/images/gallery/ESS-SAD-002.webp",
+    "gallery": "assets/images/gallery/ESS-SAD-002.webp",
+    "status": "Maquette · prototype à valider"
   },
   {
     "ref": "ESS-SAD-003",
     "cat": "Essentials",
     "collection": "Essentials",
     "name": "Sac à dos PERFORMANCE",
-    "desc": "Maquette individuelle et dossier de conception retrouvés · prix et prototype à confirmer.",
+    "desc": "Sac à dos · voir les coloris dans la galerie.",
     "price": null,
-    "img": "",
-    "gallery": "assets/images/gallery/ESS-SAD-003.jpg",
-    "status": "Galerie individuelle à importer"
+    "img": "assets/images/gallery/ESS-SAD-003.webp",
+    "gallery": "assets/images/gallery/ESS-SAD-003.webp",
+    "status": "Maquette · prototype à valider"
   },
   {
     "ref": "ESS-SAD-004",
     "cat": "Essentials",
     "collection": "Essentials",
     "name": "Sac à dos THE RIDER",
-    "desc": "Maquette individuelle et dossier de conception retrouvés · prix et prototype à confirmer.",
+    "desc": "Sac à dos · voir les coloris dans la galerie.",
     "price": null,
-    "img": "",
-    "gallery": "assets/images/gallery/ESS-SAD-004.jpg",
-    "status": "Galerie individuelle à importer"
+    "img": "assets/images/gallery/ESS-SAD-004.webp",
+    "gallery": "assets/images/gallery/ESS-SAD-004.webp",
+    "status": "Maquette · prototype à valider"
   },
   {
     "ref": "ESS-SAD-005",
     "cat": "Essentials",
     "collection": "Essentials",
     "name": "Sac à dos THE RIDER CX",
-    "desc": "Maquette individuelle et dossier de conception retrouvés · prix et prototype à confirmer.",
+    "desc": "Sac à dos · voir les coloris dans la galerie.",
     "price": null,
-    "img": "",
-    "gallery": "assets/images/gallery/ESS-SAD-005.jpg",
-    "status": "Galerie individuelle à importer"
+    "img": "assets/images/gallery/ESS-SAD-005.webp",
+    "gallery": "assets/images/gallery/ESS-SAD-005.webp",
+    "status": "Maquette · prototype à valider"
   },
   {
     "ref": "ESS-SDS-001",
     "cat": "Essentials",
     "collection": "Essentials",
     "name": "Sac de sport URBAN",
-    "desc": "Maquette individuelle et dossier de conception retrouvés · prix et prototype à confirmer.",
+    "desc": "Sac de sport · voir les coloris dans la galerie.",
     "price": null,
-    "img": "",
-    "gallery": "assets/images/gallery/ESS-SDS-001.jpg",
-    "status": "Galerie individuelle à importer"
+    "img": "assets/images/gallery/ESS-SDS-001.webp",
+    "gallery": "assets/images/gallery/ESS-SDS-001.webp",
+    "status": "Maquette · prototype à valider"
   },
   {
     "ref": "ESS-SDS-002",
     "cat": "Essentials",
     "collection": "Essentials",
     "name": "Sac de sport THE DISTRICT KID",
-    "desc": "Maquette individuelle et dossier de conception retrouvés · prix et prototype à confirmer.",
+    "desc": "Sac de sport · voir les coloris dans la galerie.",
     "price": null,
-    "img": "",
-    "gallery": "assets/images/gallery/ESS-SDS-002.jpg",
-    "status": "Galerie individuelle à importer"
+    "img": "assets/images/gallery/ESS-SDS-002.webp",
+    "gallery": "assets/images/gallery/ESS-SDS-002.webp",
+    "status": "Maquette · prototype à valider"
   },
   {
     "ref": "ESS-SDS-003",
     "cat": "Essentials",
     "collection": "Essentials",
     "name": "Sac de sport PERFORMANCE",
-    "desc": "Maquette individuelle et dossier de conception retrouvés · prix et prototype à confirmer.",
+    "desc": "Sac de sport · voir les coloris dans la galerie.",
     "price": null,
-    "img": "",
-    "gallery": "assets/images/gallery/ESS-SDS-003.jpg",
-    "status": "Galerie individuelle à importer"
+    "img": "assets/images/gallery/ESS-SDS-003.webp",
+    "gallery": "assets/images/gallery/ESS-SDS-003.webp",
+    "status": "Maquette · prototype à valider"
   },
   {
     "ref": "ESS-SDS-004",
     "cat": "Essentials",
     "collection": "Essentials",
     "name": "Sac de sport THE RIDER",
-    "desc": "Maquette individuelle et dossier de conception retrouvés · prix et prototype à confirmer.",
+    "desc": "Sac de sport · voir les coloris dans la galerie.",
     "price": null,
-    "img": "",
-    "gallery": "assets/images/gallery/ESS-SDS-004.jpg",
-    "status": "Galerie individuelle à importer"
+    "img": "assets/images/gallery/ESS-SDS-004.webp",
+    "gallery": "assets/images/gallery/ESS-SDS-004.webp",
+    "status": "Maquette · prototype à valider"
   },
   {
     "ref": "ESS-SDS-005",
     "cat": "Essentials",
     "collection": "Essentials",
     "name": "Sac de sport THE RIDER CX",
-    "desc": "Maquette individuelle et dossier de conception retrouvés · prix et prototype à confirmer.",
+    "desc": "Sac de sport · voir les coloris dans la galerie.",
     "price": null,
-    "img": "",
-    "gallery": "assets/images/gallery/ESS-SDS-005.jpg",
-    "status": "Galerie individuelle à importer"
+    "img": "assets/images/gallery/ESS-SDS-005.webp",
+    "gallery": "assets/images/gallery/ESS-SDS-005.webp",
+    "status": "Maquette · prototype à valider"
   },
   {
     "ref": "ESS-TB-001",
     "cat": "Essentials",
     "collection": "Essentials",
     "name": "Tote bag URBAN",
-    "desc": "Maquette individuelle et dossier de conception retrouvés · prix et prototype à confirmer.",
+    "desc": "Cabas en toile · voir les coloris dans la galerie.",
     "price": null,
-    "img": "",
-    "gallery": "assets/images/gallery/ESS-TB-001.jpg",
-    "status": "Galerie individuelle à importer"
+    "img": "assets/images/gallery/ESS-TB-001.webp",
+    "gallery": "assets/images/gallery/ESS-TB-001.webp",
+    "status": "Maquette · prototype à valider"
   },
   {
     "ref": "ESS-TB-002",
     "cat": "Essentials",
     "collection": "Essentials",
     "name": "Tote bag THE DISTRICT KID",
-    "desc": "Maquette individuelle et dossier de conception retrouvés · prix et prototype à confirmer.",
+    "desc": "Cabas en toile · voir les coloris dans la galerie.",
     "price": null,
-    "img": "",
-    "gallery": "assets/images/gallery/ESS-TB-002.jpg",
-    "status": "Galerie individuelle à importer"
+    "img": "assets/images/gallery/ESS-TB-002.webp",
+    "gallery": "assets/images/gallery/ESS-TB-002.webp",
+    "status": "Maquette · prototype à valider"
   },
   {
     "ref": "ESS-TB-004",
     "cat": "Essentials",
     "collection": "Essentials",
     "name": "Tote bag THE RIDER",
-    "desc": "Maquette individuelle et dossier de conception retrouvés · prix et prototype à confirmer.",
+    "desc": "Cabas en toile · voir les coloris dans la galerie.",
     "price": null,
-    "img": "",
-    "gallery": "assets/images/gallery/ESS-TB-004.jpg",
-    "status": "Galerie individuelle à importer"
+    "img": "assets/images/gallery/ESS-TB-004.webp",
+    "gallery": "assets/images/gallery/ESS-TB-004.webp",
+    "status": "Maquette · prototype à valider"
   },
   {
     "ref": "ESS-TB-005",
     "cat": "Essentials",
     "collection": "Essentials",
     "name": "Tote bag THE RIDER CX",
-    "desc": "Maquette individuelle et dossier de conception retrouvés · prix et prototype à confirmer.",
+    "desc": "Cabas en toile · voir les coloris dans la galerie.",
     "price": null,
-    "img": "",
-    "gallery": "assets/images/gallery/ESS-TB-005.jpg",
-    "status": "Galerie individuelle à importer"
+    "img": "assets/images/gallery/ESS-TB-005.webp",
+    "gallery": "assets/images/gallery/ESS-TB-005.webp",
+    "status": "Maquette · prototype à valider"
   }
 ];
