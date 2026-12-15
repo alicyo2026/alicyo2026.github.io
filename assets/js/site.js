@@ -1,7 +1,7 @@
 'use strict';
 const byId = id => document.getElementById(id);
-const collections = ['Tout', 'URBAN', 'ORIGINAL', 'ARTISTIC', 'Recovery', 'Outerwear', 'Essentials', 'Performance', 'Signature', 'Shop the look', 'Lifestyle'];
-const labels = {'Recovery':'RECOVERY','Outerwear':'Vestes','Essentials':'Accessoires','Performance':'Performance','Signature':'Signature','Shop the look':'Les ensembles'};
+const collections = ['Tout', 'Route', 'Aero', 'URBAN', 'ORIGINAL', 'ARTISTIC', 'Recovery', 'Outerwear', 'Essentials', 'Performance', 'Signature', 'Shop the look', 'Lifestyle'];
+const labels = {'Route':'ROUTE','Aero':'AÉRO','Recovery':'RECOVERY','Outerwear':'Vestes','Essentials':'Accessoires','Performance':'Performance','Signature':'Signature','Shop the look':'Les ensembles'};
 const ratings = ['', 'Validé', 'À modifier', 'En réserve', 'Refusé'];
 const normalize = value => String(value).normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase();
 const escape = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'})[c]);
@@ -23,12 +23,19 @@ const search = byId('model-search'), ideas = byId('show-concepts');
 const modal = byId('modal'), basket = byId('basket');
 const cart = [];
 let collection = 'Tout';
+const feedbackKey='edGuestFeedbackV1';
+let feedback={name:'',general:'',notes:{}};
+try {const saved=JSON.parse(localStorage.getItem(feedbackKey)||'null');if(saved&&typeof saved==='object'){feedback={name:String(saved.name||''),general:String(saved.general||''),notes:saved.notes&&typeof saved.notes==='object'?saved.notes:{}}}}catch{}
+function saveFeedback(){try{localStorage.setItem(feedbackKey,JSON.stringify(feedback))}catch{}}
+byId('reviewer-name').value=feedback.name;byId('general-feedback').value=feedback.general;
+byId('reviewer-name').addEventListener('input',e=>{feedback.name=e.target.value;saveFeedback()});
+byId('general-feedback').addEventListener('input',e=>{feedback.general=e.target.value;saveFeedback()});
 const matches = x => collection === 'Tout' || x.cat === collection || x.collection === collection;
 const featured = x => Boolean(x.gallery);
 const getRows = () => {
   const words = normalize(search.value).trim().split(/\s+/).filter(Boolean);
   return items.map((x,i)=>[x,i]).filter(([x]) => matches(x) && (ideas.checked || featured(x)) &&
-    words.every(w=>normalize([x.name,x.ref,x.collection,labels[x.collection],x.desc].join(' ')).includes(w)));
+    words.every(w=>normalize([x.name,x.ref,x.collection,labels[x.collection],x.desc,x.status].join(' ')).includes(w))).sort((a,b)=>Number(Boolean(b[0].newRelease))-Number(Boolean(a[0].newRelease)));
 };
 function countRows(rows=getRows()) {
   count.textContent = rows.length + (rows.length === 1 ? ' référence' : ' références') + ' · ' + Object.keys(votes).length + ' avis';
@@ -49,9 +56,11 @@ function render() {
       <h3>${escape(x.name)}</h3>
       <span class="price">${x.price===null?'Prix à définir':euros(x.price)}</span>
       <p>${escape(x.desc)}</p>
+      ${x.newRelease?`<span class="release-status">${escape(x.status)}</span>`:''}
       ${x.price!==null ? `<div class="sizes">${sizes.map(t=>`<label>${escape(t)}<select data-size>${options.map(z=>`<option>${z}</option>`).join('')}</select></label>`).join('')}</div>
       <button class="buy" data-action="add" type="button">Ajouter au panier test</button>` : ''}
-      <select class="vote" aria-label="Avis Eloan sur ${escape(x.name)}" data-action="vote">${ratings.map(v=>`<option value="${v}" ${votes[cardKey(x,i)]===v?'selected':''}>${v||'Avis d’Eloan : à donner'}</option>`).join('')}</select>
+      <select class="vote" aria-label="Votre avis sur ${escape(x.name)}" data-action="vote">${ratings.map(v=>`<option value="${v}" ${votes[cardKey(x,i)]===v?'selected':''}>${v||'Votre avis : à donner'}</option>`).join('')}</select>
+      <details class="model-note" ${feedback.notes[cardKey(x,i)]?'open':''}><summary>Ajouter une remarque</summary><label class="sr-only" for="note-${i}">Remarque sur ${escape(x.name)}</label><textarea id="note-${i}" data-action="note" rows="2" maxlength="600" placeholder="Coupe, couleur, logo…">${escape(feedback.notes[cardKey(x,i)]||'')}</textarea></details>
     </article>`;
   }).join('') : '<p class="empty">Aucun modèle ici pour le moment. Essaie un autre filtre ou affiche les concepts.</p>';
 }
@@ -59,7 +68,7 @@ function selectCollection(name) { collection=name; renderNav(); render(); }
 nav.addEventListener('click',e=>{const b=e.target.closest('[data-collection]');if(b){selectCollection(b.dataset.collection);nav.querySelector('.active')?.focus();}});
 search.addEventListener('input',render);
 ideas.addEventListener('change',render);
-document.querySelector('[data-featured]').addEventListener('click',()=>selectCollection('Recovery'));
+document.querySelectorAll('[data-featured]').forEach(a=>a.addEventListener('click',()=>{search.value='';selectCollection(a.dataset.featured)}));
 grid.addEventListener('click',e=>{
   const action=e.target.closest('[data-action]'), card=action?.closest('[data-index]');
   if (!card) return;
@@ -74,6 +83,7 @@ grid.addEventListener('click',e=>{
     byId('qty').textContent=cart.length;
   }
 });
+grid.addEventListener('input',e=>{if(e.target.dataset.action!=='note')return;const i=Number(e.target.closest('[data-index]').dataset.index),key=cardKey(items[i],i);if(e.target.value.trim())feedback.notes[key]=e.target.value;else delete feedback.notes[key];saveFeedback()});
 grid.addEventListener('change',e=>{
   if(e.target.dataset.action!=='vote' || !ratings.includes(e.target.value)) return;
   const i=Number(e.target.closest('[data-index]').dataset.index), key=cardKey(items[i],i);
@@ -81,12 +91,14 @@ grid.addEventListener('change',e=>{
   try { localStorage.setItem(storageKey,JSON.stringify(votes)); } catch {}
   countRows();
 });
-byId('export').addEventListener('click',()=>{
-  const text=items.map((x,i)=>(x.ref?x.ref+' · ':'')+x.name+' : '+(votes[cardKey(x,i)]||'À examiner')).join('\n');
-  const url=URL.createObjectURL(new Blob([text],{type:'text/plain;charset=utf-8'}));
-  const link=document.createElement('a'); link.href=url; link.download='Avis-Eloan.txt'; document.body.append(link); link.click(); link.remove();
-  setTimeout(()=>URL.revokeObjectURL(url),2000);
-});
+function feedbackText(){
+const header=['ELOAN DISTRICT — Avis sur le showroom',feedback.name.trim()?'Prénom : '+feedback.name.trim():'','Remarque générale / piste fournisseur : '+(feedback.general.trim()||'—'),''];
+const lines=items.map((x,i)=>({x,i,key:cardKey(x,i)})).filter(({key})=>votes[key]||feedback.notes[key]).map(({x,key})=>(x.ref?x.ref+' · ':'')+x.name+' : '+(votes[key]||'À examiner')+(feedback.notes[key]?' — '+feedback.notes[key]:''));
+return [...header.filter((s,i)=>s||i===3),...lines,...(!lines.length?['Aucun avis individuel renseigné.']:[])].join('\n');
+}
+function downloadFeedback(){const url=URL.createObjectURL(new Blob([feedbackText()],{type:'text/plain;charset=utf-8'}));const link=document.createElement('a');link.href=url;link.download='Avis-Eloan-District.txt';document.body.append(link);link.click();link.remove();setTimeout(()=>URL.revokeObjectURL(url),2000)}
+byId('export').addEventListener('click',downloadFeedback);
+byId('share-feedback').addEventListener('click',async()=>{if(navigator.share){try{await navigator.share({title:'Avis ELOAN DISTRICT',text:feedbackText()});return}catch(e){if(e.name==='AbortError')return}}if(navigator.clipboard){try{await navigator.clipboard.writeText(feedbackText());byId('share-status').textContent='Avis copiés. Tu peux les coller dans un message.';return}catch{}}downloadFeedback()});
 function drawCart() {
   basket.innerHTML=`<div class="dialog-head"><h2 id="basket-title">Panier de démonstration</h2><form method="dialog"><button>Fermer</button></form></div>
   ${cart.length?cart.map(({x,sizes},i)=>`<p>${escape(x.name)} ${escape(sizes)} · ${euros(x.price)} <button type="button" data-remove="${i}">Retirer</button></p>`).join(''):'<p>Le panier est vide.</p>'}
