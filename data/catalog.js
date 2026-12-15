@@ -47,12 +47,12 @@ const items = [
     "cat": "Lifestyle",
     "name": "T-shirt ORIGINAL 001",
     "price": 34.99,
-    "img": "assets/images/gallery/ED-T-002.webp",
-    "desc": "Noir · emblème au dos",
+    "img": "assets/images/gallery/ED-T-002-master.webp",
+    "desc": "T-shirt oversize · wordmark ELOAN DISTRICT compact poitrine, emblème ORIGINAL MASTER (plateau + E) au dos · noir, anthracite, écru.",
     "collection": "ORIGINAL",
-    "status": "Maquette · prototype à valider",
+    "status": "Maquette corrigée · logos MASTER de référence · prototype à valider",
     "ref": "ED-T-002",
-    "gallery": "assets/images/gallery/ED-T-002.webp"
+    "gallery": "assets/images/gallery/ED-T-002-master.webp"
   },
   {
     "cat": "Lifestyle",
