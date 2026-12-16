@@ -946,5 +946,893 @@ const items = [
     "gallery": "assets/images/gallery/PER-A-004.webp",
     "status": "Maquette à valider",
     "newRelease": true
+  },
+  {
+    "ref": "PER-CX-M-001",
+    "name": "Maillot — Noir & Champagne",
+    "desc": "CX 001 · Manches longues, col montant et trois poches au dos. Illustration inspirée de Zonhoven.",
+    "cat": "Performance",
+    "collection": "Cyclo-cross",
+    "price": null,
+    "img": "assets/images/gallery/CX-001.webp",
+    "gallery": "assets/images/gallery/CX-001.webp",
+    "frame": [
+      936,
+      150,
+      600,
+      310
+    ],
+    "sheetWidth": 1536,
+    "status": "Maquette · marquages indicatifs · prototype à tester",
+    "newRelease": true,
+    "scene": "assets/images/gallery/CX-001.webp",
+    "venue": "Zonhoven"
+  },
+  {
+    "ref": "PER-CX-M-002",
+    "name": "Maillot — Glacier",
+    "desc": "CX 002 · Manches longues, col montant et trois poches au dos. Illustration inspirée de Koksijde.",
+    "cat": "Performance",
+    "collection": "Cyclo-cross",
+    "price": null,
+    "img": "assets/images/gallery/CX-002.webp",
+    "gallery": "assets/images/gallery/CX-002.webp",
+    "frame": [
+      936,
+      150,
+      600,
+      310
+    ],
+    "sheetWidth": 1536,
+    "status": "Maquette · marquages indicatifs · prototype à tester",
+    "newRelease": true,
+    "scene": "assets/images/gallery/CX-002.webp",
+    "venue": "Koksijde"
+  },
+  {
+    "ref": "PER-CX-M-003",
+    "name": "Maillot — Jade",
+    "desc": "CX 003 · Manches longues, col montant et trois poches au dos. Illustration inspirée de Namur.",
+    "cat": "Performance",
+    "collection": "Cyclo-cross",
+    "price": null,
+    "img": "assets/images/gallery/CX-003.webp",
+    "gallery": "assets/images/gallery/CX-003.webp",
+    "frame": [
+      936,
+      150,
+      600,
+      310
+    ],
+    "sheetWidth": 1536,
+    "status": "Maquette · marquages indicatifs · prototype à tester",
+    "newRelease": true,
+    "scene": "assets/images/gallery/CX-003.webp",
+    "venue": "Namur"
+  },
+  {
+    "ref": "PER-CX-M-004",
+    "name": "Maillot — Bordeaux",
+    "desc": "CX 004 · Manches longues, col montant et trois poches au dos. Illustration inspirée de Koppenberg.",
+    "cat": "Performance",
+    "collection": "Cyclo-cross",
+    "price": null,
+    "img": "assets/images/gallery/CX-004.webp",
+    "gallery": "assets/images/gallery/CX-004.webp",
+    "frame": [
+      936,
+      150,
+      600,
+      310
+    ],
+    "sheetWidth": 1536,
+    "status": "Maquette · marquages indicatifs · prototype à tester",
+    "newRelease": true,
+    "scene": "assets/images/gallery/CX-004.webp",
+    "venue": "Koppenberg"
+  },
+  {
+    "ref": "PER-CX-M-005",
+    "name": "Maillot — Écru & Noir",
+    "desc": "CX 005 · Manches longues, col montant et trois poches au dos. Illustration inspirée de Hoogerheide.",
+    "cat": "Performance",
+    "collection": "Cyclo-cross",
+    "price": null,
+    "img": "assets/images/gallery/CX-005.webp",
+    "gallery": "assets/images/gallery/CX-005.webp",
+    "frame": [
+      936,
+      150,
+      600,
+      310
+    ],
+    "sheetWidth": 1536,
+    "status": "Maquette · marquages indicatifs · prototype à tester",
+    "newRelease": true,
+    "scene": "assets/images/gallery/CX-005.webp",
+    "venue": "Hoogerheide"
+  },
+  {
+    "ref": "PER-CX-M-006",
+    "name": "Maillot — Orange brûlé & Anthracite",
+    "desc": "CX 006 · Manches longues, col montant et trois poches au dos. Illustration inspirée de Diegem.",
+    "cat": "Performance",
+    "collection": "Cyclo-cross",
+    "price": null,
+    "img": "assets/images/gallery/CX-006.webp",
+    "gallery": "assets/images/gallery/CX-006.webp",
+    "frame": [
+      936,
+      150,
+      600,
+      310
+    ],
+    "sheetWidth": 1536,
+    "status": "Maquette · marquages indicatifs · prototype à tester",
+    "newRelease": true,
+    "scene": "assets/images/gallery/CX-006.webp",
+    "venue": "Diegem"
+  },
+  {
+    "ref": "PER-CX-M-007",
+    "name": "Maillot — Olive & Sable",
+    "desc": "CX 007 · Manches longues, col montant et trois poches au dos. Illustration inspirée de Gavere.",
+    "cat": "Performance",
+    "collection": "Cyclo-cross",
+    "price": null,
+    "img": "assets/images/gallery/CX-007.webp",
+    "gallery": "assets/images/gallery/CX-007.webp",
+    "frame": [
+      936,
+      150,
+      600,
+      310
+    ],
+    "sheetWidth": 1536,
+    "status": "Maquette · marquages indicatifs · prototype à tester",
+    "newRelease": true,
+    "scene": "assets/images/gallery/CX-007.webp",
+    "venue": "Gavere"
+  },
+  {
+    "ref": "PER-CX-C-001",
+    "name": "Cuissard long — Noir & Champagne",
+    "desc": "CX 001 · Coupe ajustée à bretelles.",
+    "cat": "Performance",
+    "collection": "Cyclo-cross",
+    "price": null,
+    "img": "assets/images/gallery/CX-ref.webp",
+    "gallery": "assets/images/gallery/CX-ref.webp",
+    "frame": [
+      0,
+      406,
+      768,
+      530
+    ],
+    "sheetWidth": 1536,
+    "status": "Maquette · marquages indicatifs · prototype à tester",
+    "newRelease": true
+  },
+  {
+    "ref": "PER-CX-C-002",
+    "name": "Cuissard long — Glacier",
+    "desc": "CX 002 · Coupe ajustée à bretelles.",
+    "cat": "Performance",
+    "collection": "Cyclo-cross",
+    "price": null,
+    "img": "assets/images/gallery/CX-race1.webp",
+    "gallery": "assets/images/gallery/CX-race1.webp",
+    "frame": [
+      0,
+      405,
+      512,
+      530
+    ],
+    "sheetWidth": 1536,
+    "status": "Maquette · marquages indicatifs · prototype à tester",
+    "newRelease": true
+  },
+  {
+    "ref": "PER-CX-C-003",
+    "name": "Cuissard long — Jade",
+    "desc": "CX 003 · Coupe ajustée à bretelles.",
+    "cat": "Performance",
+    "collection": "Cyclo-cross",
+    "price": null,
+    "img": "assets/images/gallery/CX-race1.webp",
+    "gallery": "assets/images/gallery/CX-race1.webp",
+    "frame": [
+      512,
+      405,
+      512,
+      530
+    ],
+    "sheetWidth": 1536,
+    "status": "Maquette · marquages indicatifs · prototype à tester",
+    "newRelease": true
+  },
+  {
+    "ref": "PER-CX-C-004",
+    "name": "Cuissard long — Bordeaux",
+    "desc": "CX 004 · Coupe ajustée à bretelles.",
+    "cat": "Performance",
+    "collection": "Cyclo-cross",
+    "price": null,
+    "img": "assets/images/gallery/CX-race1.webp",
+    "gallery": "assets/images/gallery/CX-race1.webp",
+    "frame": [
+      1024,
+      405,
+      512,
+      530
+    ],
+    "sheetWidth": 1536,
+    "status": "Maquette · marquages indicatifs · prototype à tester",
+    "newRelease": true
+  },
+  {
+    "ref": "PER-CX-C-005",
+    "name": "Cuissard long — Écru & Noir",
+    "desc": "CX 005 · Coupe ajustée à bretelles.",
+    "cat": "Performance",
+    "collection": "Cyclo-cross",
+    "price": null,
+    "img": "assets/images/gallery/CX-race2.webp",
+    "gallery": "assets/images/gallery/CX-race2.webp",
+    "frame": [
+      0,
+      405,
+      512,
+      530
+    ],
+    "sheetWidth": 1536,
+    "status": "Maquette · marquages indicatifs · prototype à tester",
+    "newRelease": true
+  },
+  {
+    "ref": "PER-CX-C-006",
+    "name": "Cuissard long — Orange brûlé & Anthracite",
+    "desc": "CX 006 · Coupe ajustée à bretelles.",
+    "cat": "Performance",
+    "collection": "Cyclo-cross",
+    "price": null,
+    "img": "assets/images/gallery/CX-race2.webp",
+    "gallery": "assets/images/gallery/CX-race2.webp",
+    "frame": [
+      512,
+      405,
+      512,
+      530
+    ],
+    "sheetWidth": 1536,
+    "status": "Maquette · marquages indicatifs · prototype à tester",
+    "newRelease": true
+  },
+  {
+    "ref": "PER-CX-C-007",
+    "name": "Cuissard long — Olive & Sable",
+    "desc": "CX 007 · Coupe ajustée à bretelles.",
+    "cat": "Performance",
+    "collection": "Cyclo-cross",
+    "price": null,
+    "img": "assets/images/gallery/CX-race2.webp",
+    "gallery": "assets/images/gallery/CX-race2.webp",
+    "frame": [
+      1024,
+      405,
+      512,
+      530
+    ],
+    "sheetWidth": 1536,
+    "status": "Maquette · marquages indicatifs · prototype à tester",
+    "newRelease": true
+  },
+  {
+    "ref": "PER-CX-P-001",
+    "name": "Pantalon VTT FIT — Noir & Champagne",
+    "desc": "CX 001 · Coupe fuselée et poche zippée.",
+    "cat": "Performance",
+    "collection": "Cyclo-cross",
+    "price": null,
+    "img": "assets/images/gallery/CX-fit1.webp",
+    "gallery": "assets/images/gallery/CX-fit1.webp",
+    "frame": [
+      0,
+      425,
+      384,
+      505
+    ],
+    "sheetWidth": 1536,
+    "status": "Maquette · marquages indicatifs · prototype à tester",
+    "newRelease": true
+  },
+  {
+    "ref": "PER-CX-P-002",
+    "name": "Pantalon VTT FIT — Glacier",
+    "desc": "CX 002 · Coupe fuselée et poche zippée.",
+    "cat": "Performance",
+    "collection": "Cyclo-cross",
+    "price": null,
+    "img": "assets/images/gallery/CX-fit1.webp",
+    "gallery": "assets/images/gallery/CX-fit1.webp",
+    "frame": [
+      384,
+      425,
+      384,
+      505
+    ],
+    "sheetWidth": 1536,
+    "status": "Maquette · marquages indicatifs · prototype à tester",
+    "newRelease": true
+  },
+  {
+    "ref": "PER-CX-P-003",
+    "name": "Pantalon VTT FIT — Jade",
+    "desc": "CX 003 · Coupe fuselée et poche zippée.",
+    "cat": "Performance",
+    "collection": "Cyclo-cross",
+    "price": null,
+    "img": "assets/images/gallery/CX-fit1.webp",
+    "gallery": "assets/images/gallery/CX-fit1.webp",
+    "frame": [
+      768,
+      425,
+      384,
+      505
+    ],
+    "sheetWidth": 1536,
+    "status": "Maquette · marquages indicatifs · prototype à tester",
+    "newRelease": true
+  },
+  {
+    "ref": "PER-CX-P-004",
+    "name": "Pantalon VTT FIT — Bordeaux",
+    "desc": "CX 004 · Coupe fuselée et poche zippée.",
+    "cat": "Performance",
+    "collection": "Cyclo-cross",
+    "price": null,
+    "img": "assets/images/gallery/CX-fit1.webp",
+    "gallery": "assets/images/gallery/CX-fit1.webp",
+    "frame": [
+      1152,
+      425,
+      384,
+      505
+    ],
+    "sheetWidth": 1536,
+    "status": "Maquette · marquages indicatifs · prototype à tester",
+    "newRelease": true
+  },
+  {
+    "ref": "PER-CX-P-005",
+    "name": "Pantalon VTT FIT — Écru & Noir",
+    "desc": "CX 005 · Coupe fuselée et poche zippée.",
+    "cat": "Performance",
+    "collection": "Cyclo-cross",
+    "price": null,
+    "img": "assets/images/gallery/CX-fit2.webp",
+    "gallery": "assets/images/gallery/CX-fit2.webp",
+    "frame": [
+      0,
+      425,
+      512,
+      505
+    ],
+    "sheetWidth": 1536,
+    "status": "Maquette · marquages indicatifs · prototype à tester",
+    "newRelease": true
+  },
+  {
+    "ref": "PER-CX-P-006",
+    "name": "Pantalon VTT FIT — Orange brûlé & Anthracite",
+    "desc": "CX 006 · Coupe fuselée et poche zippée.",
+    "cat": "Performance",
+    "collection": "Cyclo-cross",
+    "price": null,
+    "img": "assets/images/gallery/CX-fit2.webp",
+    "gallery": "assets/images/gallery/CX-fit2.webp",
+    "frame": [
+      512,
+      425,
+      512,
+      505
+    ],
+    "sheetWidth": 1536,
+    "status": "Maquette · marquages indicatifs · prototype à tester",
+    "newRelease": true
+  },
+  {
+    "ref": "PER-CX-P-007",
+    "name": "Pantalon VTT FIT — Olive & Sable",
+    "desc": "CX 007 · Coupe fuselée et poche zippée.",
+    "cat": "Performance",
+    "collection": "Cyclo-cross",
+    "price": null,
+    "img": "assets/images/gallery/CX-fit2.webp",
+    "gallery": "assets/images/gallery/CX-fit2.webp",
+    "frame": [
+      1024,
+      425,
+      512,
+      505
+    ],
+    "sheetWidth": 1536,
+    "status": "Maquette · marquages indicatifs · prototype à tester",
+    "newRelease": true
+  },
+  {
+    "ref": "PER-CX-G-001",
+    "name": "Gants longs — Noir & Champagne",
+    "desc": "CX 001 · Grip et étanchéité à tester sous la pluie.",
+    "cat": "Performance",
+    "collection": "Cyclo-cross",
+    "price": null,
+    "img": "assets/images/gallery/CX-acc1.webp",
+    "gallery": "assets/images/gallery/CX-acc1.webp",
+    "frame": [
+      0,
+      110,
+      384,
+      420
+    ],
+    "sheetWidth": 1536,
+    "status": "Maquette · marquages indicatifs · prototype à tester",
+    "newRelease": true
+  },
+  {
+    "ref": "PER-CX-G-002",
+    "name": "Gants longs — Glacier",
+    "desc": "CX 002 · Grip et étanchéité à tester sous la pluie.",
+    "cat": "Performance",
+    "collection": "Cyclo-cross",
+    "price": null,
+    "img": "assets/images/gallery/CX-acc1.webp",
+    "gallery": "assets/images/gallery/CX-acc1.webp",
+    "frame": [
+      384,
+      110,
+      384,
+      420
+    ],
+    "sheetWidth": 1536,
+    "status": "Maquette · marquages indicatifs · prototype à tester",
+    "newRelease": true
+  },
+  {
+    "ref": "PER-CX-G-003",
+    "name": "Gants longs — Jade",
+    "desc": "CX 003 · Grip et étanchéité à tester sous la pluie.",
+    "cat": "Performance",
+    "collection": "Cyclo-cross",
+    "price": null,
+    "img": "assets/images/gallery/CX-acc1.webp",
+    "gallery": "assets/images/gallery/CX-acc1.webp",
+    "frame": [
+      768,
+      110,
+      384,
+      420
+    ],
+    "sheetWidth": 1536,
+    "status": "Maquette · marquages indicatifs · prototype à tester",
+    "newRelease": true
+  },
+  {
+    "ref": "PER-CX-G-004",
+    "name": "Gants longs — Bordeaux",
+    "desc": "CX 004 · Grip et étanchéité à tester sous la pluie.",
+    "cat": "Performance",
+    "collection": "Cyclo-cross",
+    "price": null,
+    "img": "assets/images/gallery/CX-acc1.webp",
+    "gallery": "assets/images/gallery/CX-acc1.webp",
+    "frame": [
+      1152,
+      110,
+      384,
+      420
+    ],
+    "sheetWidth": 1536,
+    "status": "Maquette · marquages indicatifs · prototype à tester",
+    "newRelease": true
+  },
+  {
+    "ref": "PER-CX-G-005",
+    "name": "Gants longs — Écru & Noir",
+    "desc": "CX 005 · Grip et étanchéité à tester sous la pluie.",
+    "cat": "Performance",
+    "collection": "Cyclo-cross",
+    "price": null,
+    "img": "assets/images/gallery/CX-acc2.webp",
+    "gallery": "assets/images/gallery/CX-acc2.webp",
+    "frame": [
+      0,
+      110,
+      512,
+      420
+    ],
+    "sheetWidth": 1536,
+    "status": "Maquette · marquages indicatifs · prototype à tester",
+    "newRelease": true
+  },
+  {
+    "ref": "PER-CX-G-006",
+    "name": "Gants longs — Orange brûlé & Anthracite",
+    "desc": "CX 006 · Grip et étanchéité à tester sous la pluie.",
+    "cat": "Performance",
+    "collection": "Cyclo-cross",
+    "price": null,
+    "img": "assets/images/gallery/CX-acc2.webp",
+    "gallery": "assets/images/gallery/CX-acc2.webp",
+    "frame": [
+      512,
+      110,
+      512,
+      420
+    ],
+    "sheetWidth": 1536,
+    "status": "Maquette · marquages indicatifs · prototype à tester",
+    "newRelease": true
+  },
+  {
+    "ref": "PER-CX-G-007",
+    "name": "Gants longs — Olive & Sable",
+    "desc": "CX 007 · Grip et étanchéité à tester sous la pluie.",
+    "cat": "Performance",
+    "collection": "Cyclo-cross",
+    "price": null,
+    "img": "assets/images/gallery/CX-acc2.webp",
+    "gallery": "assets/images/gallery/CX-acc2.webp",
+    "frame": [
+      1024,
+      110,
+      512,
+      420
+    ],
+    "sheetWidth": 1536,
+    "status": "Maquette · marquages indicatifs · prototype à tester",
+    "newRelease": true
+  },
+  {
+    "ref": "PER-CX-S-001",
+    "name": "Chaussettes hiver — Noir & Champagne",
+    "desc": "CX 001 · Coton épais envisagé, à comparer au mérinos.",
+    "cat": "Performance",
+    "collection": "Cyclo-cross",
+    "price": null,
+    "img": "assets/images/gallery/CX-acc1.webp",
+    "gallery": "assets/images/gallery/CX-acc1.webp",
+    "frame": [
+      0,
+      535,
+      384,
+      394
+    ],
+    "sheetWidth": 1536,
+    "status": "Maquette · marquages indicatifs · prototype à tester",
+    "newRelease": true
+  },
+  {
+    "ref": "PER-CX-S-002",
+    "name": "Chaussettes hiver — Glacier",
+    "desc": "CX 002 · Coton épais envisagé, à comparer au mérinos.",
+    "cat": "Performance",
+    "collection": "Cyclo-cross",
+    "price": null,
+    "img": "assets/images/gallery/CX-acc1.webp",
+    "gallery": "assets/images/gallery/CX-acc1.webp",
+    "frame": [
+      384,
+      535,
+      384,
+      394
+    ],
+    "sheetWidth": 1536,
+    "status": "Maquette · marquages indicatifs · prototype à tester",
+    "newRelease": true
+  },
+  {
+    "ref": "PER-CX-S-003",
+    "name": "Chaussettes hiver — Jade",
+    "desc": "CX 003 · Coton épais envisagé, à comparer au mérinos.",
+    "cat": "Performance",
+    "collection": "Cyclo-cross",
+    "price": null,
+    "img": "assets/images/gallery/CX-acc1.webp",
+    "gallery": "assets/images/gallery/CX-acc1.webp",
+    "frame": [
+      768,
+      535,
+      384,
+      394
+    ],
+    "sheetWidth": 1536,
+    "status": "Maquette · marquages indicatifs · prototype à tester",
+    "newRelease": true
+  },
+  {
+    "ref": "PER-CX-S-004",
+    "name": "Chaussettes hiver — Bordeaux",
+    "desc": "CX 004 · Coton épais envisagé, à comparer au mérinos.",
+    "cat": "Performance",
+    "collection": "Cyclo-cross",
+    "price": null,
+    "img": "assets/images/gallery/CX-acc1.webp",
+    "gallery": "assets/images/gallery/CX-acc1.webp",
+    "frame": [
+      1152,
+      535,
+      384,
+      394
+    ],
+    "sheetWidth": 1536,
+    "status": "Maquette · marquages indicatifs · prototype à tester",
+    "newRelease": true
+  },
+  {
+    "ref": "PER-CX-S-005",
+    "name": "Chaussettes hiver — Écru & Noir",
+    "desc": "CX 005 · Coton épais envisagé, à comparer au mérinos.",
+    "cat": "Performance",
+    "collection": "Cyclo-cross",
+    "price": null,
+    "img": "assets/images/gallery/CX-acc2.webp",
+    "gallery": "assets/images/gallery/CX-acc2.webp",
+    "frame": [
+      0,
+      535,
+      512,
+      394
+    ],
+    "sheetWidth": 1536,
+    "status": "Maquette · marquages indicatifs · prototype à tester",
+    "newRelease": true
+  },
+  {
+    "ref": "PER-CX-S-006",
+    "name": "Chaussettes hiver — Orange brûlé & Anthracite",
+    "desc": "CX 006 · Coton épais envisagé, à comparer au mérinos.",
+    "cat": "Performance",
+    "collection": "Cyclo-cross",
+    "price": null,
+    "img": "assets/images/gallery/CX-acc2.webp",
+    "gallery": "assets/images/gallery/CX-acc2.webp",
+    "frame": [
+      512,
+      535,
+      512,
+      394
+    ],
+    "sheetWidth": 1536,
+    "status": "Maquette · marquages indicatifs · prototype à tester",
+    "newRelease": true
+  },
+  {
+    "ref": "PER-CX-S-007",
+    "name": "Chaussettes hiver — Olive & Sable",
+    "desc": "CX 007 · Coton épais envisagé, à comparer au mérinos.",
+    "cat": "Performance",
+    "collection": "Cyclo-cross",
+    "price": null,
+    "img": "assets/images/gallery/CX-acc2.webp",
+    "gallery": "assets/images/gallery/CX-acc2.webp",
+    "frame": [
+      1024,
+      535,
+      512,
+      394
+    ],
+    "sheetWidth": 1536,
+    "status": "Maquette · marquages indicatifs · prototype à tester",
+    "newRelease": true
+  },
+  {
+    "ref": "PER-CX-CC-001",
+    "name": "Couvre-chaussures — Noir & Champagne",
+    "desc": "CX 001 · Protection pluie à tester avec cales et crampons.",
+    "cat": "Performance",
+    "collection": "Cyclo-cross",
+    "price": null,
+    "img": "assets/images/gallery/CX-cover1.webp",
+    "gallery": "assets/images/gallery/CX-cover1.webp",
+    "frame": [
+      0,
+      113,
+      394,
+      810
+    ],
+    "sheetWidth": 1536,
+    "status": "Maquette · marquages indicatifs · prototype à tester",
+    "newRelease": true
+  },
+  {
+    "ref": "PER-CX-CC-002",
+    "name": "Couvre-chaussures — Glacier",
+    "desc": "CX 002 · Protection pluie à tester avec cales et crampons.",
+    "cat": "Performance",
+    "collection": "Cyclo-cross",
+    "price": null,
+    "img": "assets/images/gallery/CX-cover1.webp",
+    "gallery": "assets/images/gallery/CX-cover1.webp",
+    "frame": [
+      394,
+      113,
+      382,
+      810
+    ],
+    "sheetWidth": 1536,
+    "status": "Maquette · marquages indicatifs · prototype à tester",
+    "newRelease": true
+  },
+  {
+    "ref": "PER-CX-CC-003",
+    "name": "Couvre-chaussures — Jade",
+    "desc": "CX 003 · Protection pluie à tester avec cales et crampons.",
+    "cat": "Performance",
+    "collection": "Cyclo-cross",
+    "price": null,
+    "img": "assets/images/gallery/CX-cover1.webp",
+    "gallery": "assets/images/gallery/CX-cover1.webp",
+    "frame": [
+      776,
+      113,
+      380,
+      810
+    ],
+    "sheetWidth": 1536,
+    "status": "Maquette · marquages indicatifs · prototype à tester",
+    "newRelease": true
+  },
+  {
+    "ref": "PER-CX-CC-004",
+    "name": "Couvre-chaussures — Bordeaux",
+    "desc": "CX 004 · Protection pluie à tester avec cales et crampons.",
+    "cat": "Performance",
+    "collection": "Cyclo-cross",
+    "price": null,
+    "img": "assets/images/gallery/CX-cover1.webp",
+    "gallery": "assets/images/gallery/CX-cover1.webp",
+    "frame": [
+      1156,
+      113,
+      380,
+      810
+    ],
+    "sheetWidth": 1536,
+    "status": "Maquette · marquages indicatifs · prototype à tester",
+    "newRelease": true
+  },
+  {
+    "ref": "PER-CX-CC-005",
+    "name": "Couvre-chaussures — Écru & Noir",
+    "desc": "CX 005 · Protection pluie à tester avec cales et crampons.",
+    "cat": "Performance",
+    "collection": "Cyclo-cross",
+    "price": null,
+    "img": "assets/images/gallery/CX-cover2.webp",
+    "gallery": "assets/images/gallery/CX-cover2.webp",
+    "frame": [
+      0,
+      113,
+      523,
+      810
+    ],
+    "sheetWidth": 1536,
+    "status": "Maquette · marquages indicatifs · prototype à tester",
+    "newRelease": true
+  },
+  {
+    "ref": "PER-CX-CC-006",
+    "name": "Couvre-chaussures — Orange brûlé & Anthracite",
+    "desc": "CX 006 · Protection pluie à tester avec cales et crampons.",
+    "cat": "Performance",
+    "collection": "Cyclo-cross",
+    "price": null,
+    "img": "assets/images/gallery/CX-cover2.webp",
+    "gallery": "assets/images/gallery/CX-cover2.webp",
+    "frame": [
+      523,
+      113,
+      486,
+      810
+    ],
+    "sheetWidth": 1536,
+    "status": "Maquette · marquages indicatifs · prototype à tester",
+    "newRelease": true
+  },
+  {
+    "ref": "PER-CX-CC-007",
+    "name": "Couvre-chaussures — Olive & Sable",
+    "desc": "CX 007 · Protection pluie à tester avec cales et crampons.",
+    "cat": "Performance",
+    "collection": "Cyclo-cross",
+    "price": null,
+    "img": "assets/images/gallery/CX-cover2.webp",
+    "gallery": "assets/images/gallery/CX-cover2.webp",
+    "frame": [
+      1009,
+      113,
+      527,
+      810
+    ],
+    "sheetWidth": 1536,
+    "status": "Maquette · marquages indicatifs · prototype à tester",
+    "newRelease": true
+  },
+  {
+    "ref": "PER-RA-CC-001",
+    "name": "Surchaussures AÉRO — Blanc",
+    "desc": "Coupe ajustée et ED ton sur ton sur le pied.",
+    "cat": "Performance",
+    "collection": "RoadAero",
+    "price": null,
+    "img": "assets/images/gallery/Aero-cover.webp",
+    "gallery": "assets/images/gallery/Aero-cover.webp",
+    "frame": [
+      0,
+      192,
+      1122,
+      530
+    ],
+    "sheetWidth": 1122,
+    "status": "Maquette · marquages indicatifs · prototype à tester",
+    "newRelease": true
+  },
+  {
+    "ref": "PER-RA-S-001",
+    "name": "Chaussettes AÉRO — Blanc",
+    "desc": "Tige lisse et lignes argentées discrètes.",
+    "cat": "Performance",
+    "collection": "RoadAero",
+    "price": null,
+    "img": "assets/images/gallery/Aero-sock.webp",
+    "gallery": "assets/images/gallery/Aero-sock.webp",
+    "frame": [
+      0,
+      192,
+      1122,
+      530
+    ],
+    "sheetWidth": 1122,
+    "status": "Maquette · marquages indicatifs · prototype à tester",
+    "newRelease": true
+  },
+  {
+    "ref": "PER-RA-CC-002",
+    "name": "Surchaussures AÉRO — Noir",
+    "desc": "Coupe ajustée et ED ton sur ton sur le pied.",
+    "cat": "Performance",
+    "collection": "RoadAero",
+    "price": null,
+    "img": "assets/images/gallery/Aero-cover.webp",
+    "gallery": "assets/images/gallery/Aero-cover.webp",
+    "frame": [
+      0,
+      775,
+      1122,
+      530
+    ],
+    "sheetWidth": 1122,
+    "status": "Maquette · marquages indicatifs · prototype à tester",
+    "newRelease": true
+  },
+  {
+    "ref": "PER-RA-S-002",
+    "name": "Chaussettes AÉRO — Noir",
+    "desc": "Tige lisse et lignes argentées discrètes.",
+    "cat": "Performance",
+    "collection": "RoadAero",
+    "price": null,
+    "img": "assets/images/gallery/Aero-sock.webp",
+    "gallery": "assets/images/gallery/Aero-sock.webp",
+    "frame": [
+      0,
+      775,
+      1122,
+      530
+    ],
+    "sheetWidth": 1122,
+    "status": "Maquette · marquages indicatifs · prototype à tester",
+    "newRelease": true
   }
 ];
