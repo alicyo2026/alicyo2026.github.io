@@ -119,7 +119,7 @@ function drawCart() {
 byId('open-cart').addEventListener('click',()=>{drawCart();basket.showModal();});
 basket.addEventListener('click',e=>{if(e.target.dataset.remove!==undefined){cart.splice(Number(e.target.dataset.remove),1);byId('qty').textContent=cart.length;drawCart();}});
 function openRange(){
-  const target={'#mud':'Cyclo-cross','#road-aero':'RoadAero'}[location.hash];
+  const target={'#recovery':'Recovery','#mud':'Cyclo-cross','#road-aero':'RoadAero'}[location.hash];
   if(!target)return false;
   search.value='';selectCollection(target);byId('collections').scrollIntoView();return true;
 }

@@ -3,12 +3,12 @@ const items = [
     "cat": "Lifestyle",
     "name": "Hoodie URBAN 001",
     "price": 59.99,
-    "img": "assets/images/gallery/ED-H-001.webp",
+    "img": "assets/images/gallery/ED-H-001-ed85.webp",
     "desc": "Anthracite délavé · ED argent poitrine · ED discret, dos vierge",
     "collection": "URBAN",
     "status": "Maquette · prototype à valider",
     "ref": "ED-H-001",
-    "gallery": "assets/images/gallery/ED-H-001.webp"
+    "gallery": "assets/images/gallery/ED-H-001-ed85.webp"
   },
   {
     "cat": "Lifestyle",
@@ -25,23 +25,23 @@ const items = [
     "cat": "Lifestyle",
     "name": "Hoodie ARTISTIC 001",
     "price": 59.99,
-    "img": "assets/images/gallery/ED-H-003.webp",
+    "img": "assets/images/gallery/ED-H-003-ed85.webp",
     "desc": "Écru · illustration District Kid",
     "collection": "ARTISTIC",
     "status": "Maquette · prototype à valider",
     "ref": "ED-H-003",
-    "gallery": "assets/images/gallery/ED-H-003.webp"
+    "gallery": "assets/images/gallery/ED-H-003-ed85.webp"
   },
   {
     "cat": "Lifestyle",
     "name": "T-shirt URBAN 001",
     "price": 29.99,
-    "img": "assets/images/gallery/ED-T-001.webp",
+    "img": "assets/images/gallery/ED-T-001-ed85.webp",
     "desc": "Anthracite · ED argent · ED discret, dos vierge",
     "collection": "URBAN",
     "status": "Maquette · prototype à valider",
     "ref": "ED-T-001",
-    "gallery": "assets/images/gallery/ED-T-001.webp"
+    "gallery": "assets/images/gallery/ED-T-001-ed85.webp"
   },
   {
     "cat": "Lifestyle",
@@ -58,12 +58,12 @@ const items = [
     "cat": "Lifestyle",
     "name": "T-shirt ARTISTIC 001",
     "price": 34.99,
-    "img": "assets/images/gallery/ED-T-003.webp",
+    "img": "assets/images/gallery/ED-T-003-ed85.webp",
     "desc": "Écru · District Kid",
     "collection": "ARTISTIC",
     "status": "Maquette · prototype à valider",
     "ref": "ED-T-003",
-    "gallery": "assets/images/gallery/ED-T-003.webp"
+    "gallery": "assets/images/gallery/ED-T-003-ed85.webp"
   },
   {
     "cat": "Lifestyle",
@@ -122,12 +122,12 @@ const items = [
     "cat": "Outerwear",
     "name": "Doudoune WINTER URBAN",
     "price": 79.99,
-    "img": "assets/images/gallery/ED-W-001.webp",
+    "img": "assets/images/gallery/ED-W-001-ed85.webp",
     "desc": "Maquette de collection · chaleur et textile à confirmer · ED discret, dos vierge",
     "collection": "Outerwear",
     "status": "Maquette · prototype à valider",
     "ref": "ED-W-001",
-    "gallery": "assets/images/gallery/ED-W-001.webp"
+    "gallery": "assets/images/gallery/ED-W-001-ed85.webp"
   },
   {
     "cat": "Outerwear",
@@ -144,12 +144,12 @@ const items = [
     "cat": "Outerwear",
     "name": "Veste TRANSITION URBAN",
     "price": 69.99,
-    "img": "assets/images/gallery/ED-W-003.webp",
+    "img": "assets/images/gallery/ED-W-003-ed85.webp",
     "desc": "Maquette de collection · chaleur et textile à confirmer · ED discret, dos vierge",
     "collection": "Outerwear",
     "status": "Maquette · prototype à valider",
     "ref": "ED-W-003",
-    "gallery": "assets/images/gallery/ED-W-003.webp"
+    "gallery": "assets/images/gallery/ED-W-003-ed85.webp"
   },
   {
     "cat": "Outerwear",
@@ -166,12 +166,12 @@ const items = [
     "cat": "Outerwear",
     "name": "Softshell URBAN",
     "price": 59.99,
-    "img": "assets/images/gallery/ED-W-005.webp",
+    "img": "assets/images/gallery/ED-W-005-ed85.webp",
     "desc": "Maquette de collection · chaleur et textile à confirmer · ED discret, dos vierge",
     "collection": "Outerwear",
     "status": "Maquette · prototype à valider",
     "ref": "ED-W-005",
-    "gallery": "assets/images/gallery/ED-W-005.webp"
+    "gallery": "assets/images/gallery/ED-W-005-ed85.webp"
   },
   {
     "cat": "Outerwear",
@@ -348,12 +348,12 @@ const items = [
     "cat": "Lifestyle",
     "name": "FULL ZIP URBAN FIT",
     "price": 59.99,
-    "img": "assets/images/gallery/ED-Z-001.webp",
+    "img": "assets/images/gallery/ED-Z-001-ed85.webp",
     "desc": "Gilet ajusté, capuche, 400–450 GSM cible · ED poitrine, dos vierge",
     "collection": "URBAN",
     "status": "Maquette · prototype à valider",
     "ref": "ED-Z-001",
-    "gallery": "assets/images/gallery/ED-Z-001.webp"
+    "gallery": "assets/images/gallery/ED-Z-001-ed85.webp"
   },
   {
     "cat": "Performance",
@@ -423,8 +423,8 @@ const items = [
     "name": "Hoodie The District Kid — variante",
     "desc": "Illustration au dos · ED Artistic poitrine · noir, anthracite, écru.",
     "price": null,
-    "img": "assets/images/gallery/ED-H-004.webp",
-    "gallery": "assets/images/gallery/ED-H-004.webp",
+    "img": "assets/images/gallery/ED-H-004-ed85.webp",
+    "gallery": "assets/images/gallery/ED-H-004-ed85.webp",
     "status": "Maquette · prototype à valider"
   },
   {
@@ -434,8 +434,8 @@ const items = [
     "name": "Hoodie The District Rider",
     "desc": "Illustration cycliste au dos · ED Artistic poitrine · noir, anthracite, écru.",
     "price": null,
-    "img": "assets/images/gallery/ED-H-005.webp",
-    "gallery": "assets/images/gallery/ED-H-005.webp",
+    "img": "assets/images/gallery/ED-H-005-ed85.webp",
+    "gallery": "assets/images/gallery/ED-H-005-ed85.webp",
     "status": "Maquette · prototype à valider"
   },
   {
@@ -445,8 +445,8 @@ const items = [
     "name": "T-shirt The District Kid Gold",
     "desc": "Oversize · coton premium, 250 GSM cible · noir, anthracite, écru.",
     "price": null,
-    "img": "assets/images/gallery/ED-T-004.webp",
-    "gallery": "assets/images/gallery/ED-T-004.webp",
+    "img": "assets/images/gallery/ED-T-004-ed85.webp",
+    "gallery": "assets/images/gallery/ED-T-004-ed85.webp",
     "status": "Maquette · prototype à valider"
   },
   {
@@ -456,8 +456,8 @@ const items = [
     "name": "T-shirt The District Rider",
     "desc": "Oversize · coton premium, 250 GSM cible · noir, anthracite, écru.",
     "price": null,
-    "img": "assets/images/gallery/ED-T-005.webp",
-    "gallery": "assets/images/gallery/ED-T-005.webp",
+    "img": "assets/images/gallery/ED-T-005-ed85.webp",
+    "gallery": "assets/images/gallery/ED-T-005-ed85.webp",
     "status": "Maquette · prototype à valider"
   },
   {
@@ -476,10 +476,10 @@ const items = [
     "cat": "Recovery",
     "collection": "Recovery",
     "name": "Hoodie RECOVERY",
-    "desc": "Confort après l’effort · noir profond, taupe, écru.",
+    "desc": "Confort après l’effort · noir profond, taupe, écru. ED discret côté cœur. Au dos, ELOAN DISTRICT en arc et trait orange.",
     "price": null,
-    "img": "assets/images/gallery/REC-H-001.webp",
-    "gallery": "assets/images/gallery/REC-H-001.webp",
+    "img": "assets/images/gallery/REC-H-001-ed85.webp",
+    "gallery": "assets/images/gallery/REC-H-001-ed85.webp",
     "status": "Maquette · prototype à valider"
   },
   {
@@ -487,10 +487,10 @@ const items = [
     "cat": "Recovery",
     "collection": "Recovery",
     "name": "Full zip RECOVERY",
-    "desc": "Gilet zippé · noir profond, taupe, écru.",
+    "desc": "Gilet zippé · noir profond, taupe, écru. ED discret côté cœur. Au dos, ELOAN DISTRICT en arc et trait orange.",
     "price": null,
-    "img": "assets/images/gallery/REC-Z-001.webp",
-    "gallery": "assets/images/gallery/REC-Z-001.webp",
+    "img": "assets/images/gallery/REC-Z-001-ed85.webp",
+    "gallery": "assets/images/gallery/REC-Z-001-ed85.webp",
     "status": "Maquette · prototype à valider"
   },
   {
@@ -498,10 +498,10 @@ const items = [
     "cat": "Recovery",
     "collection": "Recovery",
     "name": "Sweatshirt RECOVERY",
-    "desc": "Col rond épais, coupe oversize · noir profond, taupe, écru.",
+    "desc": "Col rond épais, coupe oversize · noir profond, taupe, écru. ED discret côté cœur. Au dos, ELOAN DISTRICT en arc et trait orange.",
     "price": 59.99,
-    "img": "assets/images/gallery/REC-S-001.webp",
-    "gallery": "assets/images/gallery/REC-S-001.webp",
+    "img": "assets/images/gallery/REC-S-001-ed85.webp",
+    "gallery": "assets/images/gallery/REC-S-001-ed85.webp",
     "status": "Maquette · prototype à valider"
   },
   {
@@ -786,8 +786,8 @@ const items = [
     "name": "ROUTE — Noir & Champagne",
     "desc": "Maillot + cuissard assortis · PER-R-M-001 / PER-R-C-001 · lookbook Ventoux · vues avant, arrière et détails.",
     "price": null,
-    "img": "assets/images/gallery/PER-R-001.webp",
-    "gallery": "assets/images/gallery/PER-R-001.webp",
+    "img": "assets/images/gallery/PER-R-001-ed85.webp",
+    "gallery": "assets/images/gallery/PER-R-001-ed85.webp",
     "status": "Variante secondaire conservée · prototype à confirmer",
     "newRelease": true
   },
@@ -798,8 +798,8 @@ const items = [
     "name": "ROUTE — Glacier",
     "desc": "Maillot + cuissard assortis · PER-R-M-002 / PER-R-C-002 · lookbook Galibier · vues avant, arrière et détails.",
     "price": null,
-    "img": "assets/images/gallery/PER-R-002.webp",
-    "gallery": "assets/images/gallery/PER-R-002.webp",
+    "img": "assets/images/gallery/PER-R-002-ed85.webp",
+    "gallery": "assets/images/gallery/PER-R-002-ed85.webp",
     "status": "Variante secondaire conservée · prototype à confirmer",
     "newRelease": true
   },
@@ -810,8 +810,8 @@ const items = [
     "name": "ROUTE — District Race",
     "desc": "Maillot + cuissard assortis · PER-R-M-004 / PER-R-C-004 · lookbook Roubaix · vues avant, arrière et détails.",
     "price": null,
-    "img": "assets/images/gallery/PER-R-004.webp",
-    "gallery": "assets/images/gallery/PER-R-004.webp",
+    "img": "assets/images/gallery/PER-R-004-ed85.webp",
+    "gallery": "assets/images/gallery/PER-R-004-ed85.webp",
     "status": "Modèle phare · prototype à confirmer",
     "newRelease": true
   },
@@ -858,8 +858,8 @@ const items = [
     "name": "ROUTE — Noir vertical",
     "desc": "Maillot + cuissard assortis · PER-R-M-008 / PER-R-C-008 · lookbook Tourmalet · vues avant, arrière et détails.",
     "price": null,
-    "img": "assets/images/gallery/PER-R-008.webp",
-    "gallery": "assets/images/gallery/PER-R-008.webp",
+    "img": "assets/images/gallery/PER-R-008-ed85.webp",
+    "gallery": "assets/images/gallery/PER-R-008-ed85.webp",
     "status": "Dossier de conception complet · prototype à confirmer",
     "newRelease": true
   },
@@ -870,8 +870,8 @@ const items = [
     "name": "ROUTE — Olive",
     "desc": "Maillot + cuissard assortis · PER-R-M-009 / PER-R-C-009 · lookbook Strade Bianche · vues avant, arrière et détails.",
     "price": null,
-    "img": "assets/images/gallery/PER-R-009.webp",
-    "gallery": "assets/images/gallery/PER-R-009.webp",
+    "img": "assets/images/gallery/PER-R-009-ed85.webp",
+    "gallery": "assets/images/gallery/PER-R-009-ed85.webp",
     "status": "Dossier de conception complet · prototype à confirmer",
     "newRelease": true
   },
@@ -894,8 +894,8 @@ const items = [
     "name": "AÉRO — Blanc Jade",
     "desc": "Combinaison piste une pièce · Roubaix · blanc mat, manche Jade et ED gris perle. Coupe et matières à confirmer sur prototype.",
     "price": null,
-    "img": "assets/images/gallery/PER-A-001.webp",
-    "gallery": "assets/images/gallery/PER-A-001.webp",
+    "img": "assets/images/gallery/PER-A-001-ed85.webp",
+    "gallery": "assets/images/gallery/PER-A-001-ed85.webp",
     "status": "Modèle phare",
     "newRelease": true
   },
@@ -906,8 +906,8 @@ const items = [
     "name": "AÉRO — Noir Jade",
     "desc": "Combinaison piste une pièce · Roubaix · noir et manche Jade. Coupe et matières à confirmer sur prototype.",
     "price": null,
-    "img": "assets/images/gallery/PER-A-001-noir.webp",
-    "gallery": "assets/images/gallery/PER-A-001-noir.webp",
+    "img": "assets/images/gallery/PER-A-001-noir-ed85.webp",
+    "gallery": "assets/images/gallery/PER-A-001-noir-ed85.webp",
     "status": "Variante secondaire conservée",
     "newRelease": true
   },
@@ -930,8 +930,8 @@ const items = [
     "name": "AÉRO — Ice Blue V2",
     "desc": "Combinaison piste une pièce · Kuipke · version V2 glacier et marine. Coupe et matières à confirmer sur prototype.",
     "price": null,
-    "img": "assets/images/gallery/PER-A-003.webp",
-    "gallery": "assets/images/gallery/PER-A-003.webp",
+    "img": "assets/images/gallery/PER-A-003-ed85.webp",
+    "gallery": "assets/images/gallery/PER-A-003-ed85.webp",
     "status": "Version V2 retenue",
     "newRelease": true
   },
@@ -954,8 +954,8 @@ const items = [
     "cat": "Performance",
     "collection": "Cyclo-cross",
     "price": null,
-    "img": "assets/images/gallery/CX-001.webp",
-    "gallery": "assets/images/gallery/CX-001.webp",
+    "img": "assets/images/gallery/CX-001-ed85.webp",
+    "gallery": "assets/images/gallery/CX-001-ed85.webp",
     "frame": [
       936,
       150,
@@ -965,7 +965,7 @@ const items = [
     "sheetWidth": 1536,
     "status": "Maquette · marquages indicatifs · prototype à tester",
     "newRelease": true,
-    "scene": "assets/images/gallery/CX-001.webp",
+    "scene": "assets/images/gallery/CX-001-ed85.webp",
     "venue": "Zonhoven"
   },
   {
@@ -975,8 +975,8 @@ const items = [
     "cat": "Performance",
     "collection": "Cyclo-cross",
     "price": null,
-    "img": "assets/images/gallery/CX-002.webp",
-    "gallery": "assets/images/gallery/CX-002.webp",
+    "img": "assets/images/gallery/CX-002-ed85.webp",
+    "gallery": "assets/images/gallery/CX-002-ed85.webp",
     "frame": [
       936,
       150,
@@ -986,7 +986,7 @@ const items = [
     "sheetWidth": 1536,
     "status": "Maquette · marquages indicatifs · prototype à tester",
     "newRelease": true,
-    "scene": "assets/images/gallery/CX-002.webp",
+    "scene": "assets/images/gallery/CX-002-ed85.webp",
     "venue": "Koksijde"
   },
   {
@@ -996,8 +996,8 @@ const items = [
     "cat": "Performance",
     "collection": "Cyclo-cross",
     "price": null,
-    "img": "assets/images/gallery/CX-003.webp",
-    "gallery": "assets/images/gallery/CX-003.webp",
+    "img": "assets/images/gallery/CX-003-ed85.webp",
+    "gallery": "assets/images/gallery/CX-003-ed85.webp",
     "frame": [
       936,
       150,
@@ -1007,7 +1007,7 @@ const items = [
     "sheetWidth": 1536,
     "status": "Maquette · marquages indicatifs · prototype à tester",
     "newRelease": true,
-    "scene": "assets/images/gallery/CX-003.webp",
+    "scene": "assets/images/gallery/CX-003-ed85.webp",
     "venue": "Namur"
   },
   {
@@ -1017,8 +1017,8 @@ const items = [
     "cat": "Performance",
     "collection": "Cyclo-cross",
     "price": null,
-    "img": "assets/images/gallery/CX-004.webp",
-    "gallery": "assets/images/gallery/CX-004.webp",
+    "img": "assets/images/gallery/CX-004-ed85.webp",
+    "gallery": "assets/images/gallery/CX-004-ed85.webp",
     "frame": [
       936,
       150,
@@ -1028,7 +1028,7 @@ const items = [
     "sheetWidth": 1536,
     "status": "Maquette · marquages indicatifs · prototype à tester",
     "newRelease": true,
-    "scene": "assets/images/gallery/CX-004.webp",
+    "scene": "assets/images/gallery/CX-004-ed85.webp",
     "venue": "Koppenberg"
   },
   {
@@ -1038,8 +1038,8 @@ const items = [
     "cat": "Performance",
     "collection": "Cyclo-cross",
     "price": null,
-    "img": "assets/images/gallery/CX-005.webp",
-    "gallery": "assets/images/gallery/CX-005.webp",
+    "img": "assets/images/gallery/CX-005-ed85.webp",
+    "gallery": "assets/images/gallery/CX-005-ed85.webp",
     "frame": [
       936,
       150,
@@ -1049,7 +1049,7 @@ const items = [
     "sheetWidth": 1536,
     "status": "Maquette · marquages indicatifs · prototype à tester",
     "newRelease": true,
-    "scene": "assets/images/gallery/CX-005.webp",
+    "scene": "assets/images/gallery/CX-005-ed85.webp",
     "venue": "Hoogerheide"
   },
   {
@@ -1059,8 +1059,8 @@ const items = [
     "cat": "Performance",
     "collection": "Cyclo-cross",
     "price": null,
-    "img": "assets/images/gallery/CX-006.webp",
-    "gallery": "assets/images/gallery/CX-006.webp",
+    "img": "assets/images/gallery/CX-006-ed85.webp",
+    "gallery": "assets/images/gallery/CX-006-ed85.webp",
     "frame": [
       936,
       150,
@@ -1070,7 +1070,7 @@ const items = [
     "sheetWidth": 1536,
     "status": "Maquette · marquages indicatifs · prototype à tester",
     "newRelease": true,
-    "scene": "assets/images/gallery/CX-006.webp",
+    "scene": "assets/images/gallery/CX-006-ed85.webp",
     "venue": "Diegem"
   },
   {
@@ -1080,8 +1080,8 @@ const items = [
     "cat": "Performance",
     "collection": "Cyclo-cross",
     "price": null,
-    "img": "assets/images/gallery/CX-007.webp",
-    "gallery": "assets/images/gallery/CX-007.webp",
+    "img": "assets/images/gallery/CX-007-ed85.webp",
+    "gallery": "assets/images/gallery/CX-007-ed85.webp",
     "frame": [
       936,
       150,
@@ -1091,7 +1091,7 @@ const items = [
     "sheetWidth": 1536,
     "status": "Maquette · marquages indicatifs · prototype à tester",
     "newRelease": true,
-    "scene": "assets/images/gallery/CX-007.webp",
+    "scene": "assets/images/gallery/CX-007-ed85.webp",
     "venue": "Gavere"
   },
   {
@@ -1101,8 +1101,8 @@ const items = [
     "cat": "Performance",
     "collection": "Cyclo-cross",
     "price": null,
-    "img": "assets/images/gallery/CX-ref.webp",
-    "gallery": "assets/images/gallery/CX-ref.webp",
+    "img": "assets/images/gallery/CX-ref-ed85.webp",
+    "gallery": "assets/images/gallery/CX-ref-ed85.webp",
     "frame": [
       0,
       406,
@@ -1120,8 +1120,8 @@ const items = [
     "cat": "Performance",
     "collection": "Cyclo-cross",
     "price": null,
-    "img": "assets/images/gallery/CX-race1.webp",
-    "gallery": "assets/images/gallery/CX-race1.webp",
+    "img": "assets/images/gallery/CX-race1-ed85.webp",
+    "gallery": "assets/images/gallery/CX-race1-ed85.webp",
     "frame": [
       0,
       405,
@@ -1139,8 +1139,8 @@ const items = [
     "cat": "Performance",
     "collection": "Cyclo-cross",
     "price": null,
-    "img": "assets/images/gallery/CX-race1.webp",
-    "gallery": "assets/images/gallery/CX-race1.webp",
+    "img": "assets/images/gallery/CX-race1-ed85.webp",
+    "gallery": "assets/images/gallery/CX-race1-ed85.webp",
     "frame": [
       512,
       405,
@@ -1158,8 +1158,8 @@ const items = [
     "cat": "Performance",
     "collection": "Cyclo-cross",
     "price": null,
-    "img": "assets/images/gallery/CX-race1.webp",
-    "gallery": "assets/images/gallery/CX-race1.webp",
+    "img": "assets/images/gallery/CX-race1-ed85.webp",
+    "gallery": "assets/images/gallery/CX-race1-ed85.webp",
     "frame": [
       1024,
       405,
@@ -1177,8 +1177,8 @@ const items = [
     "cat": "Performance",
     "collection": "Cyclo-cross",
     "price": null,
-    "img": "assets/images/gallery/CX-race2.webp",
-    "gallery": "assets/images/gallery/CX-race2.webp",
+    "img": "assets/images/gallery/CX-race2-ed85.webp",
+    "gallery": "assets/images/gallery/CX-race2-ed85.webp",
     "frame": [
       0,
       405,
@@ -1196,8 +1196,8 @@ const items = [
     "cat": "Performance",
     "collection": "Cyclo-cross",
     "price": null,
-    "img": "assets/images/gallery/CX-race2.webp",
-    "gallery": "assets/images/gallery/CX-race2.webp",
+    "img": "assets/images/gallery/CX-race2-ed85.webp",
+    "gallery": "assets/images/gallery/CX-race2-ed85.webp",
     "frame": [
       512,
       405,
@@ -1215,8 +1215,8 @@ const items = [
     "cat": "Performance",
     "collection": "Cyclo-cross",
     "price": null,
-    "img": "assets/images/gallery/CX-race2.webp",
-    "gallery": "assets/images/gallery/CX-race2.webp",
+    "img": "assets/images/gallery/CX-race2-ed85.webp",
+    "gallery": "assets/images/gallery/CX-race2-ed85.webp",
     "frame": [
       1024,
       405,
@@ -1234,8 +1234,8 @@ const items = [
     "cat": "Performance",
     "collection": "Cyclo-cross",
     "price": null,
-    "img": "assets/images/gallery/CX-fit1.webp",
-    "gallery": "assets/images/gallery/CX-fit1.webp",
+    "img": "assets/images/gallery/CX-fit1-ed85.webp",
+    "gallery": "assets/images/gallery/CX-fit1-ed85.webp",
     "frame": [
       0,
       425,
@@ -1253,8 +1253,8 @@ const items = [
     "cat": "Performance",
     "collection": "Cyclo-cross",
     "price": null,
-    "img": "assets/images/gallery/CX-fit1.webp",
-    "gallery": "assets/images/gallery/CX-fit1.webp",
+    "img": "assets/images/gallery/CX-fit1-ed85.webp",
+    "gallery": "assets/images/gallery/CX-fit1-ed85.webp",
     "frame": [
       384,
       425,
@@ -1272,8 +1272,8 @@ const items = [
     "cat": "Performance",
     "collection": "Cyclo-cross",
     "price": null,
-    "img": "assets/images/gallery/CX-fit1.webp",
-    "gallery": "assets/images/gallery/CX-fit1.webp",
+    "img": "assets/images/gallery/CX-fit1-ed85.webp",
+    "gallery": "assets/images/gallery/CX-fit1-ed85.webp",
     "frame": [
       768,
       425,
@@ -1291,8 +1291,8 @@ const items = [
     "cat": "Performance",
     "collection": "Cyclo-cross",
     "price": null,
-    "img": "assets/images/gallery/CX-fit1.webp",
-    "gallery": "assets/images/gallery/CX-fit1.webp",
+    "img": "assets/images/gallery/CX-fit1-ed85.webp",
+    "gallery": "assets/images/gallery/CX-fit1-ed85.webp",
     "frame": [
       1152,
       425,
@@ -1310,8 +1310,8 @@ const items = [
     "cat": "Performance",
     "collection": "Cyclo-cross",
     "price": null,
-    "img": "assets/images/gallery/CX-fit2.webp",
-    "gallery": "assets/images/gallery/CX-fit2.webp",
+    "img": "assets/images/gallery/CX-fit2-ed85.webp",
+    "gallery": "assets/images/gallery/CX-fit2-ed85.webp",
     "frame": [
       0,
       425,
@@ -1329,8 +1329,8 @@ const items = [
     "cat": "Performance",
     "collection": "Cyclo-cross",
     "price": null,
-    "img": "assets/images/gallery/CX-fit2.webp",
-    "gallery": "assets/images/gallery/CX-fit2.webp",
+    "img": "assets/images/gallery/CX-fit2-ed85.webp",
+    "gallery": "assets/images/gallery/CX-fit2-ed85.webp",
     "frame": [
       512,
       425,
@@ -1348,8 +1348,8 @@ const items = [
     "cat": "Performance",
     "collection": "Cyclo-cross",
     "price": null,
-    "img": "assets/images/gallery/CX-fit2.webp",
-    "gallery": "assets/images/gallery/CX-fit2.webp",
+    "img": "assets/images/gallery/CX-fit2-ed85.webp",
+    "gallery": "assets/images/gallery/CX-fit2-ed85.webp",
     "frame": [
       1024,
       425,
