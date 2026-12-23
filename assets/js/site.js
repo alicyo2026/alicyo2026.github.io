@@ -1,7 +1,7 @@
 'use strict';
 const byId = id => document.getElementById(id);
-const collections = ['Tout', 'Cyclo-cross', 'RoadAero', 'Route', 'Aero', 'URBAN', 'ORIGINAL', 'ARTISTIC', 'Recovery', 'Outerwear', 'Essentials', 'Performance', 'Signature', 'Shop the look', 'Lifestyle'];
-const labels = {'Cyclo-cross':'MUD EDITION · CX','RoadAero':'ROAD AÉRO','Route':'ROUTE','Aero':'AÉRO','Recovery':'RECOVERY','Outerwear':'Vestes','Essentials':'Accessoires','Performance':'Performance','Signature':'Signature','Shop the look':'Les ensembles'};
+const collections = ['Tout', 'Clean', 'Thermal', 'WarmUp', 'Cyclo-cross', 'RoadAero', 'Route', 'Aero', 'URBAN', 'ORIGINAL', 'ARTISTIC', 'Recovery', 'Outerwear', 'Essentials', 'Performance', 'Signature', 'Shop the look', 'Lifestyle'];
+const labels = {Clean:'CX CLEAN',Thermal:'THERMAL',WarmUp:'WARM UP','Cyclo-cross':'MUD EDITION · CX','RoadAero':'ROAD AÉRO','Route':'ROUTE','Aero':'AÉRO','Recovery':'RECOVERY','Outerwear':'Vestes','Essentials':'Accessoires','Performance':'Performance','Signature':'Signature','Shop the look':'Les ensembles'};
 const ratings = ['', 'Validé', 'À modifier', 'En réserve', 'Refusé'];
 const normalize = value => String(value).normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase();
 const escape = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'})[c]);
@@ -30,12 +30,12 @@ function saveFeedback(){try{localStorage.setItem(feedbackKey,JSON.stringify(feed
 byId('reviewer-name').value=feedback.name;byId('general-feedback').value=feedback.general;
 byId('reviewer-name').addEventListener('input',e=>{feedback.name=e.target.value;saveFeedback()});
 byId('general-feedback').addEventListener('input',e=>{feedback.general=e.target.value;saveFeedback()});
-const matches = x => collection === 'Tout' || x.cat === collection || (x.collection === "RoadAero" && ["Route","Aero"].includes(collection)) || x.collection === collection;
+const matches = x => collection === 'Tout' || x.cat === collection || x.range === collection || (x.collection === "RoadAero" && ["Route","Aero"].includes(collection)) || x.collection === collection;
 const featured = x => Boolean(x.gallery);
 const getRows = () => {
   const words = normalize(search.value).trim().split(/\s+/).filter(Boolean);
   return items.map((x,i)=>[x,i]).filter(([x]) => matches(x) && (ideas.checked || featured(x)) &&
-    words.every(w=>normalize([x.name,x.ref,x.collection,labels[x.collection],x.desc,x.status].join(' ')).includes(w))).sort((a,b)=>(b[0].frame?2:Number(Boolean(b[0].newRelease)))-(a[0].frame?2:Number(Boolean(a[0].newRelease))));
+    words.every(w=>normalize([x.name,x.ref,x.collection,labels[x.collection],x.range,labels[x.range],x.range?"cyclo-cross CX":"",x.desc,x.status].join(' ')).includes(w))).sort((a,b)=>(b[0].frame?2:Number(Boolean(b[0].newRelease)))-(a[0].frame?2:Number(Boolean(a[0].newRelease))));
 };
 function countRows(rows=getRows()) {
   count.textContent = rows.length + (rows.length === 1 ? ' référence' : ' références') + ' · ' + Object.keys(votes).length + ' avis';
@@ -46,7 +46,7 @@ function renderNav() {
 function detailPhoto(x) {
   const [left,top,w,h] = x.frame;
   const src = escape(x.gallery);
-  return `<svg class="detail-photo" role="img" aria-label="${escape(x.name)}" viewBox="0 0 ${w} ${h}" style="--max-photo:${68*w/h}dvh"><svg width="${w}" height="${h}" overflow="hidden"><image x="-${left}" y="-${top}" width="${x.sheetWidth}" height="${x.sheetWidth===1122?1402:1024}" href="${src}"/></svg></svg>`;
+  return `<svg class="detail-photo" role="img" aria-label="${escape(x.name)}" viewBox="0 0 ${w} ${h}" style="--max-photo:${68*w/h}dvh"><svg width="${w}" height="${h}" overflow="hidden"><image x="-${left}" y="-${top}" width="${x.sheetWidth}" height="${x.sheetHeight || (x.sheetWidth===1122?1402:1024)}" href="${src}"/></svg></svg>`;
 }
 function render() {
   const rows = getRows();
@@ -119,7 +119,7 @@ function drawCart() {
 byId('open-cart').addEventListener('click',()=>{drawCart();basket.showModal();});
 basket.addEventListener('click',e=>{if(e.target.dataset.remove!==undefined){cart.splice(Number(e.target.dataset.remove),1);byId('qty').textContent=cart.length;drawCart();}});
 function openRange(){
-  const target={'#recovery':'Recovery','#mud':'Cyclo-cross','#road-aero':'RoadAero'}[location.hash];
+  const target={'#clean':'Clean','#thermal':'Thermal','#warm-up':'WarmUp','#recovery':'Recovery','#mud':'Cyclo-cross','#road-aero':'RoadAero'}[location.hash];
   if(!target)return false;
   search.value='';selectCollection(target);byId('collections').scrollIntoView();return true;
 }
